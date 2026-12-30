@@ -82,6 +82,42 @@ check("cuotas por proveedor esperadas", q1("SELECT COUNT(DISTINCT provider) FROM
       str(q1("SELECT COUNT(DISTINCT provider) FROM variant_installments")))
 
 w()
+w("## Campos derivados de la ficha técnica")
+w()
+w("Parseados de `description_plain` (bloque *Ficha técnica*); no son atributos estructurados del sitio.")
+w()
+total = q1("SELECT COUNT(*) FROM products")
+w("| campo | productos con valor |")
+w("|---|---:|")
+for col in ["size_cm", "size_label", "thickness_cm", "firmness", "density_kg_m3", "material",
+            "weight_supported_kg", "weight_supported_per", "color", "specs_json"]:
+    w(f"| `{col}` | {q1(f'SELECT COUNT(*) FROM products WHERE {col} IS NOT NULL')} / {total} |")
+w()
+n = q1("SELECT COUNT(*) FROM products WHERE description_plain LIKE '%Ficha t%' AND specs_json IS NULL")
+check("specs_json presente si hay ficha técnica en la descripción", n == 0, f"{n} casos")
+check("weight_supported_kg solo en productos con 'Peso soportado' en la ficha", q1("""
+    SELECT COUNT(*) FROM products
+    WHERE weight_supported_kg IS NOT NULL
+      AND description_plain NOT LIKE '%Peso soportado:%'""") == 0)
+import re as _re
+_bad = [(r[0], r[1]) for r in conn.execute("SELECT id, size_cm FROM products WHERE size_cm IS NOT NULL")
+        if not _re.fullmatch(r"\d{2,3}x\d{2,3}", r[1])]
+check("size_cm con formato NNxNN / NNxNNN / NNNxNNN", not _bad, f"{len(_bad)} casos {_bad[:5]}")
+n = q1("SELECT COUNT(*) FROM products WHERE thickness_cm IS NOT NULL AND (thickness_cm < 5 OR thickness_cm > 60)")
+check("thickness_cm en rango 5..60 cm", n == 0, f"{n} casos")
+w(f"- valores distintos de `color`: {q1('SELECT COUNT(DISTINCT color) FROM products')} "
+  f"({q1('SELECT COUNT(*) FROM products WHERE color IS NOT NULL')} productos con color)")
+w(f"- valores distintos de `firmness`: {q1('SELECT COUNT(DISTINCT firmness) FROM products')}")
+
+w()
+w("### Peso soportado (kg)")
+w()
+w("| kg | productos |")
+w("|---:|---:|")
+for r in conn.execute("SELECT weight_supported_kg, COUNT(*) c FROM products WHERE weight_supported_kg IS NOT NULL GROUP BY 1 ORDER BY 1"):
+    w(f"| {r[0]:g} | {r[1]} |")
+
+w()
 w("## Estadísticas")
 for k, v in conn.execute("SELECT key,value FROM meta WHERE key IN ('available_products','out_of_stock_products','total_stock_units','products_without_brand','products_without_media','price_min_cents','price_max_cents','categories_without_path') ORDER BY key"):
     w(f"- {k}: {v}")

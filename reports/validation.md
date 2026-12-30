@@ -1,6 +1,6 @@
 # Validación de la base `hipercolchonerias.db`
 
-Generado: 2026-12-30T16:01:26+00:00
+Generado: 2026-12-30T16:36:43+00:00
 
 ## Integridad
 - integrity_check: `ok`
@@ -32,6 +32,45 @@ Generado: 2026-12-30T16:01:26+00:00
 - [OK] product_images sin duplicados
 - [OK] variantes sin producto huérfano
 - [OK] cuotas por proveedor esperadas — 2
+
+## Campos derivados de la ficha técnica
+
+Parseados de `description_plain` (bloque *Ficha técnica*); no son atributos estructurados del sitio.
+
+| campo | productos con valor |
+|---|---:|
+| `size_cm` | 497 / 658 |
+| `size_label` | 484 / 658 |
+| `thickness_cm` | 489 / 658 |
+| `firmness` | 465 / 658 |
+| `density_kg_m3` | 315 / 658 |
+| `material` | 464 / 658 |
+| `weight_supported_kg` | 461 / 658 |
+| `weight_supported_per` | 461 / 658 |
+| `color` | 154 / 658 |
+| `specs_json` | 497 / 658 |
+
+- [OK] specs_json presente si hay ficha técnica en la descripción — 0 casos
+- [OK] weight_supported_kg solo en productos con 'Peso soportado' en la ficha
+- [OK] size_cm con formato NNxNN / NNxNNN / NNNxNNN — 0 casos []
+- [OK] thickness_cm en rango 5..60 cm — 0 casos
+- valores distintos de `color`: 9 (154 productos con color)
+- valores distintos de `firmness`: 5
+
+### Peso soportado (kg)
+
+| kg | productos |
+|---:|---:|
+| 60 | 1 |
+| 70 | 38 |
+| 80 | 20 |
+| 90 | 75 |
+| 100 | 48 |
+| 110 | 118 |
+| 115 | 22 |
+| 120 | 58 |
+| 130 | 63 |
+| 150 | 18 |
 
 ## Estadísticas
 - available_products: 376
@@ -90,6 +129,16 @@ Generado: 2026-12-30T16:01:26+00:00
  "html_lang": "es-AR",
  "related_products_count": 20,
  "page_fetched_at": "2026-12-30T15:55:43+00:00",
+ "size_cm": "80x190",
+ "size_label": "1 plaza",
+ "thickness_cm": 28.0,
+ "firmness": "firme",
+ "density_kg_m3": 30.0,
+ "material": "espuma de alta densidad, 30 kg/m³",
+ "weight_supported_kg": 110.0,
+ "weight_supported_per": "persona",
+ "color": null,
+ "specs_json": "{\"Marca y modelo\": \"JYV Ares\", \"Medida\": \"80 x 190 cm (1 plaza)\", \"Altura\": \"28 cm\", \"Material\": \"espuma de alta densidad, 30 kg/m³\", \"Sensación\": \"firme\", \"Peso soportado\": \"hasta 110 kg por persona, aproximadamente\"}",
  "price_min_ars": 385563.0,
  "price_max_ars": 385563.0,
  "list_price_min_ars": 1542250.0,

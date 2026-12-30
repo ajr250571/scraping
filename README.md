@@ -29,7 +29,7 @@ disponibilidad, SKU, cantidad de variantes o título.
 
 | Tabla | Filas | Qué contiene |
 |---|---:|---|
-| `products` | 658 | Ficha del producto: título, descripción HTML/texto, marca, SKU, peso, requiere envío, precios, disponible, stock total, SEO/meta, JSON-LD crudo, JSON MCP crudo, breadcrumbs |
+| `products` | 658 | Ficha del producto: título, descripción HTML/texto, marca, SKU, peso, requiere envío, precios, disponible, stock total, SEO/meta, JSON-LD crudo, JSON MCP crudo, breadcrumbs + **campos derivados de la ficha técnica** (medida, espesor, firmeza, densidad, material, peso soportado, color) |
 | `variants` | 658 | Variante: título, SKU, precios (normal, lista/compare-at, promocional), stock exacto, disponible, estado, visible, imagen, JSON MCP y JSON embebido `LS.variants` |
 | `variant_installments` | 5.922 | Planes de cuotas por proveedor (Mercado Pago, Pagos Personalizados): cuotas, valor de cuota, interés, total |
 | `variant_options` | 0 | Opciones por variante (esta tienda no usa opciones) |
@@ -56,6 +56,24 @@ disponibilidad, SKU, cantidad de variantes o título.
   `available` indica si hay stock vendible. Se verificó que `available=1` ⇔ `stock>0`.
 - **Fechas**: `page_fetched_at` por producto; rango global en `meta`.
 - **Peso**: `weight_value` + `weight_unit` (unidad schema.org, ej. `KGM`).
+- **Campos derivados** (`size_cm`, `size_label`, `thickness_cm`, `firmness`, `density_kg_m3`,
+  `material`, `weight_supported_kg`, `weight_supported_per`, `color`, `specs_json`): **no son
+  atributos estructurados del sitio**. La tienda no expone opciones/atributos
+  (`variant_options` = 0 filas), así que estos valores se **parsean** del bloque
+  `Ficha técnica` que viene como texto dentro de `description_plain`. Se guardan en
+  columnas tipadas para poder consultar/filtrar, y la ficha completa clave→valor queda en
+  `specs_json`. Si un producto no tiene ficha técnica (bases, almohadas, sábanas,
+  accesorios, infantiles) los campos quedan en `NULL`: **no se inventan valores**.
+  - `size_cm`: medida canónica `80x190`, `140x190`, `200x200` (de `Medida`)
+  - `size_label`: `1 plaza`, `1 plaza y media`, `2 plazas`, `queen size`, `king size`
+  - `thickness_cm`: altura del colchón en cm (`Altura` / `Altura del colchón`); en
+    "23 cm + 12 cm de patas" se toma el colchón (23)
+  - `firmness`: `firme`, `blando`, `intermedia`, `extra firme`, `firmeza moderada (intermedio)`
+  - `density_kg_m3`: densidad de la espuma en kg/m³ (solo si aparece en `Material`)
+  - `material`: texto de `Material` (ej. "espuma de alta densidad, 30 kg/m³")
+  - `weight_supported_kg` + `weight_supported_per`: "hasta 110 kg **por persona**"
+  - `color`: de la clave `Color` de la ficha (24 productos) o, si falta, del título
+    (bases sommier Gani: Chocolate / Gris / azul)
 - **Cuotas**: `variant_installments.installment_value_cents` y `total_value_cents` en centavos;
   `interest` y valores originales en `raw_json`.
 - **Datos no disponibles públicamente**: fecha de creación/edición del producto, costo interno,
@@ -67,7 +85,7 @@ disponibilidad, SKU, cantidad de variantes o título.
 |---|---|
 | `v_products` | `products` + precios en pesos (`price_min_ars`, `price_max_ars`, `list_price_min_ars`, `list_price_max_ars`) |
 | `v_variants` | Variantes + título/URL del producto + `price_ars` |
-| `v_products_flat` | Una fila por producto con categorías y tags concatenados: ideal para exportar a CSV/Excel |
+| `v_products_flat` | Una fila por producto con categorías y tags concatenados + campos derivados (`size_cm`, `thickness_cm`, `firmness`, `weight_supported_kg`, `color`, …): ideal para exportar a CSV/Excel |
 | `v_product_categories` | Producto ↔ categoría con nombre y URL |
 | `v_product_tags` | Producto ↔ tag |
 | `v_category_paths` | Categoría, URL, path, padre y profundidad |
@@ -157,14 +175,75 @@ Exportar el catálogo plano:
 SELECT * FROM v_products_flat;
 ```
 
+Ficha técnica (campos derivados) de todos los colchones:
+
+```sql
+SELECT title, size_cm, size_label, thickness_cm, firmness,
+       density_kg_m3, weight_supported_kg, material
+FROM products
+WHERE material IS NOT NULL
+ORDER BY weight_supported_kg DESC NULLS LAST;
+```
+
+Colchones que soportan al menos 120 kg por persona:
+
+```sql
+SELECT title, size_cm, firmness, thickness_cm, weight_supported_kg
+FROM products
+WHERE weight_supported_kg >= 120
+ORDER BY weight_supported_kg DESC, price_min_cents ASC;
+```
+
+Cuántos productos por medida y espesor:
+
+```sql
+SELECT size_cm, COUNT(*) AS productos, MIN(thickness_cm) AS esp_min, MAX(thickness_cm) AS esp_max
+FROM products
+WHERE size_cm IS NOT NULL
+GROUP BY size_cm
+ORDER BY productos DESC;
+```
+
+Ficha técnica cruda completa (tal como aparece en la descripción):
+
+```sql
+SELECT title, specs_json FROM products WHERE specs_json IS NOT NULL LIMIT 5;
+-- o directamente el texto original:
+SELECT title, description_plain FROM products
+WHERE description_plain LIKE '%Peso soportado:%' LIMIT 5;
+```
+
+Productos de una medida concreta (usando el campo derivado, sin depender de la categoría):
+
+```sql
+SELECT title, brand, price_min_cents/100.0 AS precio_ars, total_stock, weight_supported_kg
+FROM products
+WHERE size_cm = '140x190' AND available = 1
+ORDER BY price_min_cents;
+```
+
 ## Notas sobre los datos de este snapshot
 
 - **376 productos** disponibles y **282 sin stock**; **3.125 unidades** en total.
+- **Ficha técnica**: 497 de 658 productos la traen embebida en la descripción (todos los
+  colchones y varias bases). Cobertura de los campos derivados: `size_cm` 497,
+  `thickness_cm` 489, `size_label` 484, `firmness` 465, `material` 464,
+  `weight_supported_kg` 461, `density_kg_m3` 315, `color` 154. Los **196 productos sin
+  ficha** son bases sommier, almohadas, sábanas, accesorios e infantiles: para ellos esos
+  campos quedan en `NULL`.
+- **Peso soportado**: 461 productos. Valores más frecuentes: 110 kg (118), 90 kg (75),
+  130 kg (63), 120 kg (58), 100 kg (48), 70 kg (38), 115 kg (22), 80 kg (20), 150 kg (18).
+  Siempre expresado "por persona" (un caso dice "por lado/persona").
+- **Espesor**: 28 cm el más común (56 productos), seguido de 26 y 27 cm.
+- **Color**: solo 24 fichas traen la clave `Color`; para las bases sommier Gani se tomó del
+  título (Chocolate / Gris / azul). Los colchones no publican color.
 - 28 productos sin marca en el origen (casi todos almohadas y sábanas); se guardó `NULL`.
 - 8 productos sin imágenes (bases sommier "Natural Soft Olimpo"): el sitio muestra una
   imagen placeholder, por eso no se cargaron en `product_images`.
 - Todos los productos tienen una sola variante y ninguna opción; igual se dejó el modelo
-  `variants`/`variant_options` para soportar futuros cambios.
+  `variants`/`variant_options` para soportar futuros cambios. Por eso los atributos
+  (medida, espesor, firmeza, peso soportado) no existen como opciones estructuradas y se
+  derivan por regex de la ficha técnica (ver más arriba).
 - Los envíos y la política de devolución del JSON-LD son constantes en todo el catálogo
   (envío $0, AR, devolución 5 días, manejo/tránsito 0–1 día). Se conservan en
   `products.jsonld_product` por si cambian.
@@ -185,7 +264,7 @@ SELECT * FROM v_products_flat;
 | `scripts/fetch_catalog.py` | Descarga el catálogo vía MCP y guarda `raw/catalog/` |
 | `scripts/fetch_pages.py` | Descarga y extrae las 658 páginas de producto (reanudable) |
 | `scripts/fetch_categories.py` | Descarga las 73 páginas de categoría/colección |
-| `scripts/build_db.py` | Construye `hipercolchonerias.db` desde los JSON |
+| `scripts/build_db.py` | Construye `hipercolchonerias.db` desde los JSON (incluye el parseo de la ficha técnica → campos derivados) |
 | `scripts/validate_db.py` | Validaciones de integridad/consistencia → `reports/validation.md` |
 
 Para regenerar todo desde cero:

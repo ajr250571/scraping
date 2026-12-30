@@ -95,6 +95,33 @@ FROM variant_installments GROUP BY provider, installments ORDER BY provider, ins
 run("Vista plana", """
 SELECT * FROM v_products_flat
 """, limit=5)
+run("Ficha técnica derivada: colchones por peso soportado", """
+SELECT title, size_cm, size_label, thickness_cm, firmness,
+       density_kg_m3, weight_supported_kg, weight_supported_per
+FROM products
+WHERE weight_supported_kg IS NOT NULL
+ORDER BY weight_supported_kg DESC, price_min_cents ASC
+""", limit=12)
+run("Peso soportado: distribución", """
+SELECT weight_supported_kg AS kg_soportados, COUNT(*) AS productos
+FROM products WHERE weight_supported_kg IS NOT NULL
+GROUP BY weight_supported_kg ORDER BY weight_supported_kg DESC
+""")
+run("Medidas y espesores", """
+SELECT size_cm, COUNT(*) AS productos,
+       MIN(thickness_cm) AS espesor_min_cm, MAX(thickness_cm) AS espesor_max_cm
+FROM products WHERE size_cm IS NOT NULL
+GROUP BY size_cm ORDER BY productos DESC
+""")
+run("Sensación (firmeza) por cantidad de productos", """
+SELECT firmness, COUNT(*) AS productos
+FROM products WHERE firmness IS NOT NULL
+GROUP BY firmness ORDER BY productos DESC
+""")
+run("Ficha técnica cruda (specs_json) de un colchón", """
+SELECT title, specs_json FROM products
+WHERE handle = 'colchon-1-plaza-jyv-ares-espuma-80x190'
+""")
 run("Metadatos del scrapeo", """
 SELECT key, value FROM meta ORDER BY key
 """, limit=50)

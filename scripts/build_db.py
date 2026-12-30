@@ -24,6 +24,115 @@ CATS_DIR = os.path.join(ROOT, "raw", "categories")
 
 WS_RE = re.compile(r"\s+")
 
+# ---- Ficha tecnica embebida en la descripcion del producto ----
+# El sitio no expone atributos estructurados (variant_options = 0 filas): medida, altura,
+# densidad, sensacion, peso soportado y color viajan como texto en un bloque "Ficha tecnica"
+# dentro de description_plain. Estos regex extraen campos derivados de ese bloque.
+FICHA_RE = re.compile(r"^[ \t]*Ficha\s+t[e\u00e9]cnica[ \t]*$", re.M)
+SIZE_RE = re.compile(r"(\d{2,3}(?:[.,]\d+)?)\s*[x\u00d7]\s*(\d{2,3}(?:[.,]\d+)?)\s*cm", re.I)
+SIZE_LABEL_RE = re.compile(r"\(([^)]+)\)")
+CM_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*cm", re.I)
+DENSITY_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*kg\s*/\s*m", re.I)
+WEIGHT_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*kg", re.I)
+PER_RE = re.compile(r"por\s+(persona|lado|plaza)", re.I)
+COLOR_TITLE_RE = re.compile(
+    r"\b(blanco|negro|gris|beige|azul|celeste|rosa|bordo|borgo\u00f1a|crudo|marfil|chocolate|natural)\b", re.I)
+
+
+def _num(s):
+    """'30,5' / '30.5' -> float."""
+    try:
+        return float(str(s).replace(",", "."))
+    except (TypeError, ValueError):
+        return None
+
+
+def parse_specs_sheet(desc, title=None):
+    """Devuelve (ficha, derivados) leyendo el bloque 'Ficha tecnica' de la descripcion.
+
+    ficha: dict clave -> valor tal como lo publica el sitio (se guarda en products.specs_json).
+    derivados: columnas tipadas derivadas de esa ficha. Nada se inventa: si la clave no
+    aparece, el campo queda en NULL.
+    """
+    ficha = {}
+    deriv = {
+        "size_cm": None, "size_label": None, "thickness_cm": None, "firmness": None,
+        "density_kg_m3": None, "material": None, "weight_supported_kg": None,
+        "weight_supported_per": None, "color": None,
+    }
+    desc = desc or ""
+    m = FICHA_RE.search(desc)
+    if m:
+        for line in desc[m.end():].split("\n")[1:]:
+            s = line.strip()
+            if s.startswith("\u00bf") or s.startswith("Preguntas"):
+                break  # fin de la ficha: sigue "Para quien es?" / "Preguntas frecuentes"
+            if not s or ":" not in s:
+                continue
+            key, val = s.split(":", 1)
+            key, val = norm_name(key), norm_name(val)
+            if key and val:
+                ficha[key] = val
+
+    if ficha:
+        # Medida: "80 x 190 cm (1 plaza)"
+        med = ficha.get("Medida")
+        if med:
+            sm = SIZE_RE.search(med)
+            if sm:
+                deriv["size_cm"] = f"{_fmt(sm.group(1))}x{_fmt(sm.group(2))}"
+            lm = SIZE_LABEL_RE.search(med)
+            if lm:
+                deriv["size_label"] = norm_name(lm.group(1)).lower()
+        # Altura / Altura del colchon: "28 cm" o "23 cm + 12 cm de patas" -> 23
+        alt = ficha.get("Altura") or ficha.get("Altura del colch\u00f3n")
+        if not alt:
+            for k, v in ficha.items():
+                if k.lower().startswith("altura"):
+                    alt = v
+                    break
+        if alt:
+            am = CM_RE.search(alt)
+            if am:
+                deriv["thickness_cm"] = _num(am.group(1))
+        # Sensacion: "firme" / "blando" / "intermedia" / "extra firme"
+        if ficha.get("Sensaci\u00f3n"):
+            deriv["firmness"] = ficha["Sensaci\u00f3n"].lower()
+        # Material + densidad: "espuma de alta densidad, 30 kg/m3"
+        mat = ficha.get("Material") or ficha.get("Material del colch\u00f3n")
+        if mat:
+            deriv["material"] = mat
+            dm = DENSITY_RE.search(mat)
+            if dm:
+                deriv["density_kg_m3"] = _num(dm.group(1))
+        # Peso soportado: "hasta 110 kg por persona, aproximadamente"
+        ps = ficha.get("Peso soportado")
+        if ps:
+            wm = WEIGHT_RE.search(ps)
+            if wm:
+                deriv["weight_supported_kg"] = _num(wm.group(1))
+            pm = PER_RE.search(ps)
+            if pm:
+                deriv["weight_supported_per"] = pm.group(1).lower()
+        # Color: solo 24 fichas lo traen; si falta, se busca en el titulo (bases sommier)
+        if ficha.get("Color"):
+            deriv["color"] = ficha["Color"].lower()
+
+    if not deriv["color"] and title:
+        tm = COLOR_TITLE_RE.search(title)
+        if tm:
+            deriv["color"] = tm.group(1).lower()
+
+    return ficha, deriv
+
+
+def _fmt(s):
+    """'80,0' -> '80'; '190' -> '190' (para armar la medida canonica 80x190)."""
+    v = _num(s)
+    if v is None:
+        return str(s).strip()
+    return str(int(v)) if v == int(v) else str(v)
+
 
 def norm_name(s):
     if s is None:
@@ -87,7 +196,19 @@ CREATE TABLE products (
     meta_json TEXT,
     breadcrumb_json TEXT,
     mcp_json TEXT,
-    page_fetched_at TEXT
+    page_fetched_at TEXT,
+    -- Campos DERIVADOS: parseados del bloque "Ficha tecnica" dentro de description_plain.
+    -- No son atributos estructurados del sitio (variant_options esta vacio).
+    size_cm TEXT,
+    size_label TEXT,
+    thickness_cm REAL,
+    firmness TEXT,
+    density_kg_m3 REAL,
+    material TEXT,
+    weight_supported_kg REAL,
+    weight_supported_per TEXT,
+    color TEXT,
+    specs_json TEXT
 );
 
 CREATE TABLE variants (
@@ -232,6 +353,8 @@ CREATE INDEX idx_category_paths_parent ON category_paths(parent_category_id);
 CREATE INDEX idx_collection_pages_category ON collection_pages(category_id);
 CREATE INDEX idx_products_available ON products(available);
 CREATE INDEX idx_products_brand ON products(brand);
+CREATE INDEX idx_products_size_cm ON products(size_cm);
+CREATE INDEX idx_products_weight_supported ON products(weight_supported_kg);
 """
 
 VIEWS = """
@@ -329,6 +452,14 @@ SELECT p.id,
        p.title,
        p.brand,
        p.sku,
+       p.size_cm,
+       p.size_label,
+       p.thickness_cm,
+       p.firmness,
+       p.density_kg_m3,
+       p.weight_supported_kg,
+       p.weight_supported_per,
+       p.color,
        p.price_min_cents,
        ROUND(p.price_min_cents / 100.0, 2) AS price_min_ars,
        p.list_price_min_cents,
@@ -542,6 +673,10 @@ def main():
             total_stock = sum(int(v.get("stock") or 0) for v in ls_variants)
             sku = parsed.get("sku") or ((mcp_variants[0].get("sku")) if mcp_variants else None)
 
+            # ficha tecnica embebida en la descripcion -> campos derivados
+            ficha, specs = parse_specs_sheet(
+                (p.get("description") or {}).get("plain"), p.get("title"))
+
             prod_rows.append((
                 pid, p.get("handle"), p.get("url"), p.get("title"),
                 (p.get("description") or {}).get("plain"),
@@ -561,6 +696,11 @@ def main():
                 len(page.get("related_products") or []),
                 jdump(pj), jdump(meta), jdump(page.get("breadcrumb_items")),
                 jdump(p), page.get("fetched_at"),
+                # ---- derivados de la ficha tecnica ----
+                specs["size_cm"], specs["size_label"], specs["thickness_cm"],
+                specs["firmness"], specs["density_kg_m3"], specs["material"],
+                specs["weight_supported_kg"], specs["weight_supported_per"],
+                specs["color"], jdump(ficha) if ficha else None,
             ))
 
             # variantes
@@ -707,8 +847,10 @@ def main():
             "list_price_min_cents,list_price_max_cents,variant_count,available,availability_status,"
             "jsonld_availability,total_stock,product_options_json,seo_title,seo_description,meta_title,"
             "meta_description,og_title,og_description,og_image,canonical_url,html_lang,related_products_count,"
-            "jsonld_product,meta_json,breadcrumb_json,mcp_json,page_fetched_at) "
-            "VALUES (" + ",".join(["?"] * 39) + ")", prod_rows)
+            "jsonld_product,meta_json,breadcrumb_json,mcp_json,page_fetched_at,"
+            "size_cm,size_label,thickness_cm,firmness,density_kg_m3,material,"
+            "weight_supported_kg,weight_supported_per,color,specs_json) "
+            "VALUES (" + ",".join(["?"] * 49) + ")", prod_rows)
         conn.executemany(
             "INSERT INTO variants (id,product_id,title,description_plain,sku,price_cents,list_price_cents,"
             "compare_at_price_cents,promotional_price_cents,price_currency,stock,available,status,is_visible,"

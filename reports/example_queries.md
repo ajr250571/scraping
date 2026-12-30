@@ -123,9 +123,9 @@ SELECT * FROM v_products
 WHERE handle = 'colchon-1-plaza-jyv-ares-espuma-80x190'
 ```
 
-| id | handle | url | title | description_plain | description_html | brand | sku | gtin | mpn | weight_value | weight_unit | requires_shipping | price_min_cents | price_max_cents | price_currency | list_price_min_cents | list_price_max_cents | variant_count | available | availability_status | jsonld_availability | total_stock | product_options_json | seo_title | seo_description | meta_title | meta_description | og_title | og_description | og_image | canonical_url | html_lang | related_products_count | jsonld_product | meta_json | breadcrumb_json | mcp_json | page_fetched_at | price_min_ars | price_max_ars | list_price_min_ars | list_price_max_ars |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 360292686 | colchon-1-plaza-jyv-ares-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | Colchón 1 Plaza JYV Ares Espuma 80x190 | Colchón 1 plaza JYV Ares, 80x190 cm. Es un colchón firme de espuma de alta de... | <p><strong style="color:#000000">Colchón 1 plaza JYV Ares, 80x190 cm.</strong... | JyV | 1245 |  |  | 11.0 | KGM | 1 | 38556300 | 38556300 | ARS | 154225000 | 154225000 | 1 | 0 | out_of_stock | http://schema.org/OutOfStock | 0 |  | Colchón 1 Plaza JYV Ares 80x190 Espuma | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | Colchón 1 Plaza JYV Ares 80x190 Espuma | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | Colchón 1 Plaza JYV Ares Espuma 80x190 | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | http://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5... | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | es-AR | 20 | {"@type": "Product", "@id": "https://hipercolchonerias.com.ar/productos/colch... | {"content-type": "text/html; charset=utf-8", "x-ua-compatible": "IE=edge,chro... | [{"position": 1, "name": "Inicio", "url": "https://hipercolchonerias.com.ar"}... | {"id": "360292686", "handle": "colchon-1-plaza-jyv-ares-espuma-80x190", "url"... | 2026-12-30T15:55:43+00:00 | 385563.0 | 385563.0 | 1542250.0 | 1542250.0 |
+| id | handle | url | title | description_plain | description_html | brand | sku | gtin | mpn | weight_value | weight_unit | requires_shipping | price_min_cents | price_max_cents | price_currency | list_price_min_cents | list_price_max_cents | variant_count | available | availability_status | jsonld_availability | total_stock | product_options_json | seo_title | seo_description | meta_title | meta_description | og_title | og_description | og_image | canonical_url | html_lang | related_products_count | jsonld_product | meta_json | breadcrumb_json | mcp_json | page_fetched_at | size_cm | size_label | thickness_cm | firmness | density_kg_m3 | material | weight_supported_kg | weight_supported_per | color | specs_json | price_min_ars | price_max_ars | list_price_min_ars | list_price_max_ars |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 360292686 | colchon-1-plaza-jyv-ares-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | Colchón 1 Plaza JYV Ares Espuma 80x190 | Colchón 1 plaza JYV Ares, 80x190 cm. Es un colchón firme de espuma de alta de... | <p><strong style="color:#000000">Colchón 1 plaza JYV Ares, 80x190 cm.</strong... | JyV | 1245 |  |  | 11.0 | KGM | 1 | 38556300 | 38556300 | ARS | 154225000 | 154225000 | 1 | 0 | out_of_stock | http://schema.org/OutOfStock | 0 |  | Colchón 1 Plaza JYV Ares 80x190 Espuma | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | Colchón 1 Plaza JYV Ares 80x190 Espuma | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | Colchón 1 Plaza JYV Ares Espuma 80x190 | Colchón 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m³, firme, 28 ... | http://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5... | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | es-AR | 20 | {"@type": "Product", "@id": "https://hipercolchonerias.com.ar/productos/colch... | {"content-type": "text/html; charset=utf-8", "x-ua-compatible": "IE=edge,chro... | [{"position": 1, "name": "Inicio", "url": "https://hipercolchonerias.com.ar"}... | {"id": "360292686", "handle": "colchon-1-plaza-jyv-ares-espuma-80x190", "url"... | 2026-12-30T15:55:43+00:00 | 80x190 | 1 plaza | 28.0 | firme | 30.0 | espuma de alta densidad, 30 kg/m³ | 110.0 | persona |  | {"Marca y modelo": "JYV Ares", "Medida": "80 x 190 cm (1 plaza)", "Altura": "... | 385563.0 | 385563.0 | 1542250.0 | 1542250.0 |
 
 ## Su variante (v_variants)
 
@@ -206,15 +206,114 @@ FROM variant_installments GROUP BY provider, installments ORDER BY provider, ins
 SELECT * FROM v_products_flat
 ```
 
-| id | handle | url | title | brand | sku | price_min_cents | price_min_ars | list_price_min_cents | list_price_min_ars | price_currency | available | total_stock | availability_status | categories | tags |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 360292686 | colchon-1-plaza-jyv-ares-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | Colchón 1 Plaza JYV Ares Espuma 80x190 | JyV | 1245 | 38556300 | 385563.0 | 154225000 | 1542250.0 | ARS | 0 | 0 | out_of_stock | 1 Plaza \| 80x190 \| COLCHONES \| Cyber Monday \| Yubrinazo | JyV \| colchon \| espuma \| firmeza \| soporte |
-| 360361413 | colchon-1-plaza-y-media-jyv-ares-espuma-90x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-jyv-ares-e... | Colchón 1 Plaza y Media JYV Ares Espuma 90x190 | JyV | 1246 | 41320800 | 413208.0 | 165283000 | 1652830.0 | ARS | 1 | 17 | in_stock | 1 1/2 Plaza \| 90x190 \| COLCHONES \| Cyber Monday \| Yubrinazo | JyV \| alta \| colchon \| espuma \| firmeza |
-| 360366290 | colchon-1-plaza-natural-soft-virtus-euro-pillow-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-natural-soft-virtu... | Colchón 1 Plaza Natural Soft Virtus Euro Pillow Espuma 80x190 | Natural Soft | 1200 | 30177000 | 301770.0 | 120708000 | 1207080.0 | ARS | 0 | 0 | out_of_stock | 1 Plaza \| 80x190 \| COLCHONES \| Yubrinazo | colchon \| confort \| espuma \| natural \| soporte |
-| 360366831 | colchon-1-plaza-y-media-natural-soft-virtus-euro-pillow-espuma-90x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-natural-so... | Colchón 1 Plaza y Media Natural Soft Virtus Euro Pillow Espuma 90x190 | Natural Soft | 1202 | 32346000 | 323460.0 | 129383800 | 1293838.0 | ARS | 0 | 0 | out_of_stock | 1 1/2 Plaza \| 90x190 \| COLCHONES \| Yubrinazo | confort \| espuma \| natural \| soporte \| virtus |
-| 360367386 | colchon-1-plaza-y-media-natural-soft-virtus-euro-pillow-espuma-100x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-natural-so... | Colchón 1 Plaza y Media Natural Soft Virtus Euro Pillow Espuma 100x190 | Natural Soft | 1203 | 35708700 | 357087.0 | 142834900 | 1428349.0 | ARS | 1 | 17 | in_stock | 1 1/2 Plaza \| 100x190 \| COLCHONES \| Yubrinazo | confort \| espuma \| natural \| soporte \| virtus |
+| id | handle | url | title | brand | sku | size_cm | size_label | thickness_cm | firmness | density_kg_m3 | weight_supported_kg | weight_supported_per | color | price_min_cents | price_min_ars | list_price_min_cents | list_price_min_ars | price_currency | available | total_stock | availability_status | categories | tags |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 360292686 | colchon-1-plaza-jyv-ares-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80... | Colchón 1 Plaza JYV Ares Espuma 80x190 | JyV | 1245 | 80x190 | 1 plaza | 28.0 | firme | 30.0 | 110.0 | persona |  | 38556300 | 385563.0 | 154225000 | 1542250.0 | ARS | 0 | 0 | out_of_stock | 1 Plaza \| 80x190 \| COLCHONES \| Cyber Monday \| Yubrinazo | JyV \| colchon \| espuma \| firmeza \| soporte |
+| 360361413 | colchon-1-plaza-y-media-jyv-ares-espuma-90x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-jyv-ares-e... | Colchón 1 Plaza y Media JYV Ares Espuma 90x190 | JyV | 1246 | 90x190 | 1 plaza y media | 28.0 | firme | 30.0 | 110.0 | persona |  | 41320800 | 413208.0 | 165283000 | 1652830.0 | ARS | 1 | 17 | in_stock | 1 1/2 Plaza \| 90x190 \| COLCHONES \| Cyber Monday \| Yubrinazo | JyV \| alta \| colchon \| espuma \| firmeza |
+| 360366290 | colchon-1-plaza-natural-soft-virtus-euro-pillow-espuma-80x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-natural-soft-virtu... | Colchón 1 Plaza Natural Soft Virtus Euro Pillow Espuma 80x190 | Natural Soft | 1200 | 80x190 | 1 plaza | 26.0 | firme | 26.0 | 90.0 | persona | natural | 30177000 | 301770.0 | 120708000 | 1207080.0 | ARS | 0 | 0 | out_of_stock | 1 Plaza \| 80x190 \| COLCHONES \| Yubrinazo | colchon \| confort \| espuma \| natural \| soporte |
+| 360366831 | colchon-1-plaza-y-media-natural-soft-virtus-euro-pillow-espuma-90x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-natural-so... | Colchón 1 Plaza y Media Natural Soft Virtus Euro Pillow Espuma 90x190 | Natural Soft | 1202 | 90x190 | 1 plaza y media | 26.0 | firme | 26.0 | 90.0 | persona | natural | 32346000 | 323460.0 | 129383800 | 1293838.0 | ARS | 0 | 0 | out_of_stock | 1 1/2 Plaza \| 90x190 \| COLCHONES \| Yubrinazo | confort \| espuma \| natural \| soporte \| virtus |
+| 360367386 | colchon-1-plaza-y-media-natural-soft-virtus-euro-pillow-espuma-100x190 | https://hipercolchonerias.com.ar/productos/colchon-1-plaza-y-media-natural-so... | Colchón 1 Plaza y Media Natural Soft Virtus Euro Pillow Espuma 100x190 | Natural Soft | 1203 | 100x190 | 1 plaza y media | 26.0 | firme | 26.0 | 90.0 | persona | natural | 35708700 | 357087.0 | 142834900 | 1428349.0 | ARS | 1 | 17 | in_stock | 1 1/2 Plaza \| 100x190 \| COLCHONES \| Yubrinazo | confort \| espuma \| natural \| soporte \| virtus |
 
 _... y 653 filas más_
+
+## Ficha técnica derivada: colchones por peso soportado
+
+```sql
+SELECT title, size_cm, size_label, thickness_cm, firmness,
+       density_kg_m3, weight_supported_kg, weight_supported_per
+FROM products
+WHERE weight_supported_kg IS NOT NULL
+ORDER BY weight_supported_kg DESC, price_min_cents ASC
+```
+
+| title | size_cm | size_label | thickness_cm | firmness | density_kg_m3 | weight_supported_kg | weight_supported_per |
+|---|---|---|---|---|---|---|---|
+| Colchón 1 Plaza y Media Natural Soft Select Espuma 100x190 | 100x190 | 1 plaza y media | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón 2 Plazas Natural Soft Select Espuma 140x190 | 140x190 | 2 plazas | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón 2 Plazas JYV Hefesto Espuma 140x190 | 140x190 | 2 plazas | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón y Sommier 1 Plaza y Media Natural Soft Select Espuma 100x190 | 100x190 | 1 plaza y media | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón Queen Size Natural Soft Select Espuma 160x200 | 160x200 | queen size | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón Queen Size JYV Hefesto Espuma 160x200 | 160x200 | queen size | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón y Sommier 2 Plazas Natural Soft Select Espuma 140x190 | 140x190 | 2 plazas | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón y Sommier 2 Plazas JYV Hefesto Espuma 140x190 | 140x190 | 2 plazas | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón King Size Natural Soft Select Espuma 180x200 | 180x200 | king size | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón King Size JYV Hefesto Espuma 180x200 | 180x200 | king size | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón King Size Natural Soft Select Espuma 200x200 | 200x200 | king size | 28.0 | firme | 36.0 | 150.0 | persona |
+| Colchón King Size JYV Hefesto Espuma 200x200 | 200x200 | king size | 28.0 | firme | 36.0 | 150.0 | persona |
+
+_... y 449 filas más_
+
+## Peso soportado: distribución
+
+```sql
+SELECT weight_supported_kg AS kg_soportados, COUNT(*) AS productos
+FROM products WHERE weight_supported_kg IS NOT NULL
+GROUP BY weight_supported_kg ORDER BY weight_supported_kg DESC
+```
+
+| kg_soportados | productos |
+|---|---|
+| 150.0 | 18 |
+| 130.0 | 63 |
+| 120.0 | 58 |
+| 115.0 | 22 |
+| 110.0 | 118 |
+| 100.0 | 48 |
+| 90.0 | 75 |
+| 80.0 | 20 |
+| 70.0 | 38 |
+| 60.0 | 1 |
+
+## Medidas y espesores
+
+```sql
+SELECT size_cm, COUNT(*) AS productos,
+       MIN(thickness_cm) AS espesor_min_cm, MAX(thickness_cm) AS espesor_max_cm
+FROM products WHERE size_cm IS NOT NULL
+GROUP BY size_cm ORDER BY productos DESC
+```
+
+| size_cm | productos | espesor_min_cm | espesor_max_cm |
+|---|---|---|---|
+| 140x190 | 118 | 20.0 | 35.0 |
+| 100x190 | 75 | 18.0 | 35.0 |
+| 80x190 | 73 | 14.0 | 33.0 |
+| 160x200 | 51 | 23.0 | 35.0 |
+| 200x200 | 44 | 25.0 | 35.0 |
+| 90x190 | 41 | 18.0 | 29.0 |
+| 180x200 | 38 | 25.0 | 35.0 |
+| 130x190 | 29 | 18.0 | 29.0 |
+| 150x190 | 12 | 21.0 | 29.0 |
+| 80x200 | 4 | 21.0 | 21.0 |
+
+_... y 6 filas más_
+
+## Sensación (firmeza) por cantidad de productos
+
+```sql
+SELECT firmness, COUNT(*) AS productos
+FROM products WHERE firmness IS NOT NULL
+GROUP BY firmness ORDER BY productos DESC
+```
+
+| firmness | productos |
+|---|---|
+| firme | 331 |
+| blando | 65 |
+| intermedia | 45 |
+| extra firme | 13 |
+| firmeza moderada (intermedio) | 11 |
+
+## Ficha técnica cruda (specs_json) de un colchón
+
+```sql
+SELECT title, specs_json FROM products
+WHERE handle = 'colchon-1-plaza-jyv-ares-espuma-80x190'
+```
+
+| title | specs_json |
+|---|---|
+| Colchón 1 Plaza JYV Ares Espuma 80x190 | {"Marca y modelo": "JYV Ares", "Medida": "80 x 190 cm (1 plaza)", "Altura": "... |
 
 ## Metadatos del scrapeo
 
@@ -225,7 +324,7 @@ SELECT key, value FROM meta ORDER BY key
 | key | value |
 |---|---|
 | available_products | 376 |
-| built_at_utc | 2026-12-30T16:01:26+00:00 |
+| built_at_utc | 2026-12-30T16:35:56+00:00 |
 | catalog_snapshot_mtime_utc | 2026-12-30T15:54:12+00:00 |
 | catalog_total_count | 658 |
 | categories_count | 52 |
