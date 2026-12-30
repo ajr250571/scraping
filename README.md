@@ -266,6 +266,8 @@ ORDER BY price_min_cents;
 | `scripts/fetch_categories.py` | Descarga las 73 páginas de categoría/colección |
 | `scripts/build_db.py` | Construye `hipercolchonerias.db` desde los JSON (incluye el parseo de la ficha técnica → campos derivados) |
 | `scripts/validate_db.py` | Validaciones de integridad/consistencia → `reports/validation.md` |
+| `scripts/run_examples.py` | Ejecuta las consultas de ejemplo → `reports/example_queries.md` |
+| `scripts/export_excel.py` | Genera `hipercolchonerias.xlsx` (Excel con todos los datos, columnas en español) |
 
 Para regenerar todo desde cero:
 
@@ -276,6 +278,7 @@ python scripts\fetch_pages.py --workers 4
 python scripts\fetch_categories.py
 python scripts\build_db.py
 python scripts\validate_db.py
+python scripts\export_excel.py
 ```
 
 Nota: `fetch_pages.py` y `fetch_categories.py` saltean archivos ya existentes; usar `--force`
@@ -294,7 +297,8 @@ ejecutar desde cualquier directorio.
 ├── scripts/     # scrapers, extracción, construcción y validación de la base
 ├── raw/         # datos crudos tal como los devolvió el sitio (catálogo MCP, páginas, categorías)
 ├── reports/     # validation.md + example_queries.md
-└── hipercolchonerias.db   # generado, NO versionado (ver abajo)
+├── hipercolchonerias.db   # generado, NO versionado (ver abajo)
+└── hipercolchonerias.xlsx # generado, NO versionado (ver abajo)
 ```
 
 `hipercolchonerias.db` **no se sube al repo** (está en `.gitignore`): es un binario de ~17 MB
@@ -305,6 +309,21 @@ python scripts/build_db.py
 python scripts/validate_db.py
 ```
 
+## Excel
+
+`python scripts/export_excel.py` genera **`hipercolchonerias.xlsx`** (633 KB) con los
+nombres de columna en español, encabezado en negrita, filtro y panel congelado:
+
+| Hoja | Filas | Contenido |
+|---|---:|---|
+| `Productos` | 658 | Una fila por producto (35 columnas): marca, SKU, precios ARS, stock, disponible, categorías, etiquetas, SEO, descripción y los campos derivados de la ficha técnica (medida, tamaño, espesor, firmeza, densidad, material, peso soportado, color) + `ficha_técnica_json` |
+| `Variantes` | 658 | ID, producto, SKU, precio ARS, precio lista, stock, disponible, visible, estado, imagen |
+| `Cuotas` | 5.922 | Proveedor, cantidad de cuotas, valor de cuota, interés, total, sin interés |
+| `Categorias` | 2.861 | Producto ↔ categoría con URL de la rama y posición en el breadcrumb |
+
+El `.xlsx` también está en `.gitignore`: se regenera desde la base. Se arma con `zipfile`
++ XML (sin dependencias externas), usando celdas numéricas reales para precios/stock.
+
 Los datos crudos de `raw/` sí están versionados, por lo que la base se puede regenerar sin
-volver a scrapear el sitio. Lo único ignorado además de la base son `__pycache__/`, `*.pyc`
-y archivos de entorno/credenciales (`.env`).
+volver a scrapear el sitio. Lo único ignorado además de la base y el `.xlsx` son
+`__pycache__/`, `*.pyc` y archivos de entorno/credenciales (`.env`).
