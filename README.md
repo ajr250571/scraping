@@ -312,15 +312,21 @@ python scripts/validate_db.py
 
 ## Excel
 
-`python scripts/export_excel.py` genera **`hipercolchonerias.xlsx`** (633 KB) con los
+`python scripts/export_excel.py` genera **`hipercolchonerias.xlsx`** (602 KB) con los
 nombres de columna en español, encabezado en negrita, filtro y panel congelado:
 
 | Hoja | Filas | Contenido |
 |---|---:|---|
-| `Productos` | 658 | Una fila por producto (35 columnas): marca, SKU, precios ARS, stock, disponible, categorías, etiquetas, SEO, descripción y los campos derivados de la ficha técnica (medida, tamaño, espesor, firmeza, densidad, material, peso soportado, color) + `ficha_técnica_json` |
+| `Productos` | 658 | Una fila por producto (33 columnas): marca, SKU, precios ARS, stock, disponible, categorías, etiquetas, SEO y los campos derivados de la ficha técnica (medida, tamaño, espesor, firmeza, densidad, material, peso soportado, color) |
+| `Descripciones` | 658 | id, título, `descripción` completa (hasta 3.900 caracteres) y `ficha_técnica_json` |
 | `Variantes` | 658 | ID, producto, SKU, precio ARS, precio lista, stock, disponible, visible, estado, imagen |
 | `Cuotas` | 5.922 | Proveedor, cantidad de cuotas, valor de cuota, interés, total, sin interés |
 | `Categorias` | 2.861 | Producto ↔ categoría con URL de la rama y posición en el breadcrumb |
+
+Las filas llevan **altura fija (15 pt)** a propósito: si se deja que Excel auto-ajuste, una
+fila con texto largo (la descripción de 3.900 caracteres) puede medir miles de puntos y la
+hoja se ve **vacía** al abrirla. Por eso los textos largos viven en la hoja `Descripciones`
+y no se usa `wrapText`.
 
 El `.xlsx` también está en `.gitignore`: se regenera desde la base.
 Backends del exportador:

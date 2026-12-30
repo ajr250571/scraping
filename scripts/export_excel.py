@@ -69,16 +69,28 @@ SHEETS = [
                    (SELECT COUNT(*) FROM product_images pi WHERE pi.product_id = p.id) AS cantidad_imágenes,
                    p.seo_title                    AS seo_título,
                    p.meta_description             AS seo_descripción,
-                   p.description_plain             AS descripción,
-                   p.specs_json                    AS ficha_técnica_json,
                    p.page_fetched_at              AS fecha_captura
             FROM products p
             ORDER BY p.id
         """,
-        "widths": {"título": 52, "descripción": 60, "ficha_técnica_json": 40, "categorías": 34,
-                   "material": 34, "seo_título": 30, "seo_descripción": 30, "url": 44,
-                   "código_url": 40, "etiquetas": 24},
-        "wrap": ["descripción", "ficha_técnica_json", "categorías"],
+        "widths": {"título": 52, "categorías": 34, "material": 34, "seo_título": 30,
+                   "seo_descripción": 30, "url": 44, "código_url": 40, "etiquetas": 24},
+    },
+    {
+        "name": "Descripciones",
+        "title": (
+            "Textos largos (descripción completa y ficha técnica en JSON). Van en hoja aparte "
+            "para que la hoja Productos quede limpia y liviana."
+        ),
+        "sql": """
+            SELECT p.id           AS id_producto,
+                   p.title        AS título,
+                   p.description_plain AS descripción,
+                   p.specs_json   AS ficha_técnica_json
+            FROM products p
+            ORDER BY p.id
+        """,
+        "widths": {"título": 52, "descripción": 90, "ficha_técnica_json": 60},
     },
     {
         "name": "Variantes",
@@ -170,7 +182,7 @@ def cell_xml(ref, value, style=None):
 
 
 def sheet_xml(header, rows, widths, wrap=None):
-    wrap_cols = {i for i, h in enumerate(header, 1) if h in (wrap or ())}
+    wrap_cols = set()  # sin wrap: con texto largo Excel auto-ajusta la altura y la hoja se ve vacia
     ncols = len(header)
     last_col = col_letter(ncols)
     dim = f"A1:{last_col}{len(rows) + 1}"
@@ -295,7 +307,7 @@ def build_with_openpyxl(out_path, sheets):
     """
     try:
         from openpyxl import Workbook
-        from openpyxl.styles import Alignment, Font
+        from openpyxl.styles import Font
         from openpyxl.utils import get_column_letter
     except ImportError:
         return False
@@ -303,7 +315,6 @@ def build_with_openpyxl(out_path, sheets):
     wb = Workbook()
     wb.remove(wb.active)
     bold = Font(bold=True)
-    wrap = Alignment(wrap_text=True, vertical="top")
     for name, header, rows, widths, wrap_cols in sheets:
         ws = wb.create_sheet(title=name)
         ws.append(header)
@@ -316,10 +327,11 @@ def build_with_openpyxl(out_path, sheets):
         last_col = get_column_letter(len(header))
         ws.freeze_panes = "A2"
         ws.auto_filter.ref = f"A1:{last_col}{len(rows) + 1}"
-        wcols = {i for i, h in enumerate(header, 1) if h in (wrap_cols or ())}
-        for i in wcols:
-            for r in range(2, len(rows) + 2):
-                ws.cell(row=r, column=i).alignment = wrap
+        # Altura de fila EXPLICITA: sin esto Excel auto-ajusta la altura de las filas que
+        # tienen texto largo y una fila puede ocupar miles de puntos -> la hoja se ve vacía
+        # (era el bug de la hoja Productos, que traía la descripción de hasta 3.900 chars).
+        for r in range(1, len(rows) + 2):
+            ws.row_dimensions[r].height = 15
     wb.save(out_path)
     return True
 
