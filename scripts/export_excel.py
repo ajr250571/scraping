@@ -145,7 +145,7 @@ SHEETS = [
 
 def esc(v):
     s = "" if v is None else str(v)
-    s = CTRL_RE.sub("", s)
+    s = CTRL_RE.sub("", s).replace("\t", " ")
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 
@@ -173,6 +173,7 @@ def sheet_xml(header, rows, widths, wrap=None):
     wrap_cols = {i for i, h in enumerate(header, 1) if h in (wrap or ())}
     ncols = len(header)
     last_col = col_letter(ncols)
+    dim = f"A1:{last_col}{len(rows) + 1}"
     cols = "".join(
         f'<col min="{i}" max="{i}" width="{widths.get(h, 18)}" customWidth="1"/>'
         for i, h in enumerate(header, 1)
@@ -180,9 +181,12 @@ def sheet_xml(header, rows, widths, wrap=None):
     out = [
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',
         '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">',
-        '<sheetViews><sheetView workbookViewId="0">'
+        f'<dimension ref="{dim}"/>',
+        '<sheetViews><sheetView tabSelected="1" workbookViewId="0">'
         '<pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/>'
+        '<selection pane="bottomLeft" activeCell="A2" sqref="A2"/>'
         "</sheetView></sheetViews>",
+        '<sheetFormatPr defaultRowHeight="15"/>',
         "<cols>" + cols + "</cols>",
         "<sheetData>",
     ]
@@ -233,6 +237,7 @@ STYLES = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>
 <xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf>
 </cellXfs>
+<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
 </styleSheet>"""
 
 
@@ -252,6 +257,7 @@ def build_workbook(out_path, sheets):
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
         'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+        '<bookViews><workbookView/></bookViews>'
         f"<sheets>{wb_sheets}</sheets></workbook>"
     )
     wb_rels_items = "".join(
@@ -280,6 +286,44 @@ def build_workbook(out_path, sheets):
             z.writestr(f"xl/worksheets/sheet{i}.xml", sheet_xml(header, rows, widths, wrap))
 
 
+# --------------------------------------------------------------------------- backend openpyxl
+
+def build_with_openpyxl(out_path, sheets):
+    """Escribe el .xlsx con openpyxl (formato estándar, seguro para Excel).
+
+    Devuelve True si openpyxl está instalado; si no, se usa el escritor propio.
+    """
+    try:
+        from openpyxl import Workbook
+        from openpyxl.styles import Alignment, Font
+        from openpyxl.utils import get_column_letter
+    except ImportError:
+        return False
+
+    wb = Workbook()
+    wb.remove(wb.active)
+    bold = Font(bold=True)
+    wrap = Alignment(wrap_text=True, vertical="top")
+    for name, header, rows, widths, wrap_cols in sheets:
+        ws = wb.create_sheet(title=name)
+        ws.append(header)
+        for c in ws[1]:
+            c.font = bold
+        for i, h in enumerate(header, 1):
+            ws.column_dimensions[get_column_letter(i)].width = widths.get(h, 18)
+        for row in rows:
+            ws.append(list(row))
+        last_col = get_column_letter(len(header))
+        ws.freeze_panes = "A2"
+        ws.auto_filter.ref = f"A1:{last_col}{len(rows) + 1}"
+        wcols = {i for i, h in enumerate(header, 1) if h in (wrap_cols or ())}
+        for i in wcols:
+            for r in range(2, len(rows) + 2):
+                ws.cell(row=r, column=i).alignment = wrap
+    wb.save(out_path)
+    return True
+
+
 # --------------------------------------------------------------------------- main
 
 def main():
@@ -296,9 +340,12 @@ def main():
 
     if os.path.exists(OUT):
         os.remove(OUT)
-    build_workbook(OUT, built)
+    ok = build_with_openpyxl(OUT, built)
+    backend = "openpyxl" if ok else "stdlib (zipfile+XML)"
+    if not ok:
+        build_workbook(OUT, built)
     size = os.path.getsize(OUT)
-    print(f"\nExcel creado: {OUT} ({size / 1024:.0f} KB)")
+    print(f"\nExcel creado: {OUT} ({size / 1024:.0f} KB) — backend: {backend}")
     print("Generado:", datetime.now(timezone.utc).isoformat(timespec="seconds"))
 
 

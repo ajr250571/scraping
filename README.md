@@ -284,9 +284,10 @@ python scripts\export_excel.py
 Nota: `fetch_pages.py` y `fetch_categories.py` saltean archivos ya existentes; usar `--force`
 para volver a bajar todo (el de categorías no tiene `--force`: borrar `raw/categories/` primero).
 
-Solo se usa la **biblioteca estándar de Python 3** (no hay dependencias externas que instalar).
-Los scripts resuelven las rutas de forma relativa a la raíz del repo, así que se pueden
-ejecutar desde cualquier directorio.
+Los scripts de scraping, base y reportes usan solo la **biblioteca estándar de Python 3**.
+La única dependencia opcional es `openpyxl`, únicamente para exportar el Excel
+(si falta, `export_excel.py` usa su propio escritor). Los scripts resuelven las rutas de
+forma relativa a la raíz del repo, así que se pueden ejecutar desde cualquier directorio.
 
 ## Repositorio
 
@@ -321,8 +322,16 @@ nombres de columna en español, encabezado en negrita, filtro y panel congelado:
 | `Cuotas` | 5.922 | Proveedor, cantidad de cuotas, valor de cuota, interés, total, sin interés |
 | `Categorias` | 2.861 | Producto ↔ categoría con URL de la rama y posición en el breadcrumb |
 
-El `.xlsx` también está en `.gitignore`: se regenera desde la base. Se arma con `zipfile`
-+ XML (sin dependencias externas), usando celdas numéricas reales para precios/stock.
+El `.xlsx` también está en `.gitignore`: se regenera desde la base.
+Backends del exportador:
+
+- Si **openpyxl** está instalado (`python -m pip install openpyxl`), se usa: escribe un
+  `.xlsx` estándar y es el camino recomendado (es el que se usó para el archivo actual).
+- Si no está, cae a un escritor propio con `zipfile` + XML (módulo `build_workbook`), sin
+  dependencias. Genera el mismo contenido (celdas numéricas reales, panel congelado,
+  autofiltro, `<dimension>`), aunque sin formato de cabecera.
+
+El script imprime qué backend usó: `— backend: openpyxl` o `— backend: stdlib (zipfile+XML)`.
 
 Los datos crudos de `raw/` sí están versionados, por lo que la base se puede regenerar sin
 volver a scrapear el sitio. Lo único ignorado además de la base y el `.xlsx` son
