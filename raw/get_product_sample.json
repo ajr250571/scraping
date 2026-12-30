@@ -1,0 +1,101 @@
+{
+ "ucp": {
+  "version": "2026-08-25",
+  "capabilities": {
+   "dev.ucp.shopping.catalog.lookup": [
+    {
+     "version": "2026-08-25"
+    }
+   ]
+  }
+ },
+ "product": {
+  "id": "360292686",
+  "handle": "colchon-1-plaza-jyv-ares-espuma-80x190",
+  "url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/",
+  "title": "Colchón 1 Plaza JYV Ares Espuma 80x190",
+  "description": {
+   "plain": "Colchón 1 plaza JYV Ares, 80x190 cm. Es un colchón firme de espuma de alta densidad de 30 kg/m³, con 28 cm de altura, que soporta hasta 110 kg por persona.\nEs colchón solo, sin la base. Imagen ilustrativa.\nFicha técnica\nMarca y modelo: JYV Ares\nMedida: 80 x 190 cm (1 plaza)\nAltura: 28 cm\nMaterial: espuma de alta densidad, 30 kg/m³\nSensación: firme\nPeso soportado: hasta 110 kg por persona, aproximadamente\n¿Para quién es?\nPara quien prefiere un descanso firme en una cama individual. La espuma de alta densidad reparte el peso de forma pareja, así hombros, caderas y espalda reciben un apoyo uniforme que ayuda a mantener una buena postura.\nPreguntas frecuentes\n¿Qué medida es un colchón de 1 plaza?\nUn colchón de 1 plaza mide 80 x 190 cm, la medida de este JYV Ares.\n¿El JYV Ares es firme o blando?\nEs firme: su espuma de alta densidad de 30 kg/m³ mantiene la firmeza con el uso y evita deformaciones prematuras.\n¿Cuánto peso aguanta el colchón JYV Ares?\nHasta 110 kg por persona, aproximadamente.\n¿Incluye la base?\nNo, se vende solo, sin base. La imagen es ilustrativa.\n¿Cómo se cuida?\nConviene rotarlo periódicamente, ventilar el dormitorio y usar una funda protectora.",
+   "html": "<p><strong style=\"color:#000000\">Colchón 1 plaza JYV Ares, 80x190 cm.</strong> Es un colchón firme de espuma de alta densidad de 30 kg/m³, con 28 cm de altura, que soporta hasta 110 kg por persona.</p>\n<p><strong style=\"color:#000000\">Es colchón solo, sin la base. Imagen ilustrativa.</strong></p>\n<p><strong style=\"color:#000000\">Ficha técnica</strong></p>\n<ul>\n<li><strong style=\"color:#000000\">Marca y modelo:</strong> JYV Ares</li>\n<li><strong style=\"color:#000000\">Medida:</strong> 80 x 190 cm (1 plaza)</li>\n<li><strong style=\"color:#000000\">Altura:</strong> 28 cm</li>\n<li><strong style=\"color:#000000\">Material:</strong> espuma de alta densidad, 30 kg/m³</li>\n<li><strong style=\"color:#000000\">Sensación:</strong> firme</li>\n<li><strong style=\"color:#000000\">Peso soportado:</strong> hasta 110 kg por persona, aproximadamente</li>\n</ul>\n<p><strong style=\"color:#000000\">¿Para quién es?</strong></p>\n<p>Para quien prefiere un descanso firme en una cama individual. La espuma de alta densidad reparte el peso de forma pareja, así hombros, caderas y espalda reciben un apoyo uniforme que ayuda a mantener una buena postura.</p>\n<p><strong style=\"color:#000000\">Preguntas frecuentes</strong></p>\n<p><strong style=\"color:#000000\">¿Qué medida es un colchón de 1 plaza?</strong><br>Un colchón de 1 plaza mide 80 x 190 cm, la medida de este JYV Ares.</p>\n<p><strong style=\"color:#000000\">¿El JYV Ares es firme o blando?</strong><br>Es firme: su espuma de alta densidad de 30 kg/m³ mantiene la firmeza con el uso y evita deformaciones prematuras.</p>\n<p><strong style=\"color:#000000\">¿Cuánto peso aguanta el colchón JYV Ares?</strong><br>Hasta 110 kg por persona, aproximadamente.</p>\n<p><strong style=\"color:#000000\">¿Incluye la base?</strong><br>No, se vende solo, sin base. La imagen es ilustrativa.</p>\n<p><strong style=\"color:#000000\">¿Cómo se cuida?</strong><br>Conviene rotarlo periódicamente, ventilar el dormitorio y usar una funda protectora.</p>"
+  },
+  "categories": [
+   {
+    "value": "COLCHONES",
+    "taxonomy": "merchant"
+   },
+   {
+    "value": "1 Plaza",
+    "taxonomy": "merchant"
+   },
+   {
+    "value": "80x190",
+    "taxonomy": "merchant"
+   },
+   {
+    "value": "Cyber Monday",
+    "taxonomy": "merchant"
+   },
+   {
+    "value": "Yubrinazo",
+    "taxonomy": "merchant"
+   }
+  ],
+  "price_range": {
+   "min": {
+    "amount": 38556300,
+    "currency": "ARS"
+   },
+   "max": {
+    "amount": 38556300,
+    "currency": "ARS"
+   }
+  },
+  "list_price_range": {
+   "min": {
+    "amount": 154225000,
+    "currency": "ARS"
+   },
+   "max": {
+    "amount": 154225000,
+    "currency": "ARS"
+   }
+  },
+  "media": [
+   {
+    "type": "image",
+    "url": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5c5f17864634008023-1024-1024.jpg",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "variants": [
+   {
+    "id": "1615175723",
+    "title": "Colchón 1 Plaza JYV Ares Espuma 80x190",
+    "sku": "1245",
+    "description": {
+     "plain": "Colchón 1 Plaza JYV Ares Espuma 80x190"
+    },
+    "price": {
+     "amount": 38556300,
+     "currency": "ARS"
+    },
+    "list_price": {
+     "amount": 154225000,
+     "currency": "ARS"
+    },
+    "availability": {
+     "available": false,
+     "status": "out_of_stock"
+    }
+   }
+  ],
+  "tags": [
+   "colchon",
+   "espuma",
+   "firmeza",
+   "JyV",
+   "soporte"
+  ]
+ }
+}

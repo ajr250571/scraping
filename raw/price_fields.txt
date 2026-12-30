@@ -1,0 +1,3 @@
+﻿non-null counts: {'price_with_payment_discount_short': 658}
+price_with_payment_discount_short [(385563, '$347.006,70'), (413208, '$371.887,20'), (301770, '$271.593,00'), (323460, '$291.114,00'), (357087, '$321.378,30')]
+providers: {'Mercado Pago': 658, 'Pagos Personalizados': 658}

@@ -1,0 +1,9 @@
+﻿get_product top keys: ['ucp', 'product']
+product keys: ['id', 'handle', 'url', 'title', 'description', 'categories', 'price_range', 'list_price_range', 'media', 'variants', 'tags']
+variants keys: ['id', 'title', 'sku', 'description', 'price', 'list_price', 'availability']
+options: None
+messages: None
+keys only in get_product: set()
+keys only in search_catalog: set()
+JSON-LD product keys: {'@type': 658, '@id': 658, 'name': 658, 'image': 658, 'description': 658, 'sku': 658, 'brand': 630, 'weight': 658, 'offers': 658}
+JSON-LD offers keys: {'@type': 658, 'url': 658, 'priceCurrency': 658, 'price': 658, 'shippingDetails': 658, 'hasMerchantReturnPolicy': 658, 'availability': 658, 'inventoryLevel': 658, 'seller': 658}

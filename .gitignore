@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# SQLite: la base se regenera con `python scripts/build_db.py` desde raw/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Temporales / salidas de depuración
+*.tmp
+*.bak
+*.log.bak
+.~*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Entornos y credenciales
+.env
+.env.*

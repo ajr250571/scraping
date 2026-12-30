@@ -1,0 +1,33 @@
+﻿idx 22855
+4_measurement_id : "G-56Q0D4322F",
+        gads_measurement_id : "AW-16593498621",
+        has_preexisting_google_mc_catalog : false,
+        has_google_analytics_track_product_ids : false,
+        skip_ga4_frontend_analytics : false,
+        skip_gads_frontend_analytics : false,
+        name: "Hipercolchonerias\u0020Yubrin",
+        has_kits_v2: false,
+        nube_sdk_product_state: "full",
+    };
+        LS.cart = {"id":null,"hash":null,"subtotal":0,"has_non_shippable_products":false,"has_shippable_products":false,"items":[],"grouped_items":[],"analytics_items":[]};
+    LS.hasCartMinimumValue = false;
+    LS.abStorefrontCartExperiments = null;
+    LS.lang = "es_AR";
+    LS.langCode = "es";
+    LS.currency = {
+        code : "ARS",
+        display_short: "\u0024",
+        display_long: "\u0024\u0020ARS",
+        cents_separator : ",",
+        thousands_separator : "."
+    };
+    LS.country = "AR";
+        LS.product = {
+        id : 360292686,
+        name : 'Colch\u00F3n\u00201\u0020Plaza\u0020JYV\u0020Ares\u0020Espuma\u002080x190',
+        requires_shipping: true,
+        brand: 'JyV',
+        tags : [
+                        'JyV',                        'colchon',                        'espuma',                        'firmeza',                        'soporte'                    ]
+    };
+                    LS.variants = [{"product_id":360292686,"price_short":"$385.563,00","price_long":"$385.563,00 ARS","price_number":385563,"price_number_raw":38556300,"price_with_payment_discount_short":"$347.006,70","price_without_taxes":null,"compare_at_price_short":"$1.542.250,00","compare_at_price_long":"$1.542.250,00 ARS","compare_at_price_number":1542250,"compare_at_price_number_raw":154225000,"has_promotional_price":true,"has_price_table_discount":false,"discount_percentage_number":75,"promotional_price_short":null,"promotional_price_number":null,"price_table_discount_amount_number":null,"promotion_discount_amount_number":null,"price_discount_percentage_number":null,"stock":0,"sku":"1245","available":false,"is_visible":true,"contact":false,"option0":null,"option1":null,"option2":null,"id":1615175723,"image":1249993571,"image_url":"\/\/acdn-us.mitiendanube.com\/stores\/008\/035\/510\/products\/9-a3b721c8f54a7c5c5f17864634008023-1024-1024.webp","installments_data

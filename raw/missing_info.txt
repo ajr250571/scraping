@@ -1,0 +1,38 @@
+﻿NO MEDIA: 8
+{"id": "367446338", "title": "Base Sommier Natural Soft Olimpo 80x190", "handle": "base-sommier-natural-soft-olimpo-80x190", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446368", "title": "Base Sommier Natural Soft Olimpo 90x190", "handle": "base-sommier-natural-soft-olimpo-90x190", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446393", "title": "Base Sommier Natural Soft Olimpo 100x190", "handle": "base-sommier-natural-soft-olimpo-100x190", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446418", "title": "Base Sommier Natural Soft Olimpo 130x190", "handle": "base-sommier-natural-soft-olimpo-130x190", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446451", "title": "Base Sommier Natural Soft Olimpo 140x190", "handle": "base-sommier-natural-soft-olimpo-140x190", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446479", "title": "Base Sommier Natural Soft Olimpo 80x200", "handle": "base-sommier-natural-soft-olimpo-80x200", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446509", "title": "Base Sommier Natural Soft Olimpo 90x200", "handle": "base-sommier-natural-soft-olimpo-90x200", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+{"id": "367446536", "title": "Base Sommier Natural Soft Olimpo 100x200", "handle": "base-sommier-natural-soft-olimpo-100x200", "og_image": "http://acdn-us.mitiendanube.com/assets/stores/img/no-photo-640-0.webp", "variant_image_url": ["//acdn-us.mitiendanube.com/assets/stores/img/no-photo-1024-1024.webp"], "variant_image": [0], "page_media_count": 0}
+NO BRAND: 28
+('374638365', 'Almohada Alma 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638375', 'Almohada Alma 70x44', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638388', 'Almohada Bella Durmiente 70x45', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638397', 'Almohada Cannon Espuma 70 x 40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638407', 'Almohada Cervical Fiber Ball Sensitve 50x42', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638416', 'Almohada Cervical Fiber Ball Viscoelastica Sense Air 60x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638423', 'Almohada Cervical Sensorial King 58x38', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638434', 'Almohada Cherie Capullos 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638450', 'Almohada Cherie Eternelle 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638468', 'Almohada Dubella 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638480', 'Almohada Dubella 70x44', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638489', 'Almohada Dubella 70x50', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638498', 'Almohada Dubella 80x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638507', 'Almohada Dubella 90x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638517', 'Almohada Duvet 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638528', 'Almohada Duvetina con Alma 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638542', 'Almohada FiberBall Nativa 70x50', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638551', 'Almohada FiberBall Nativa 80x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638556', 'Almohada FiberBall Nativa 90x50', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638568', 'Almohada FiberBall Naturis con Nucleo 70x45', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638642', 'Almohada Suamir 70x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638649', 'Almohada Suamir 80x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638659', 'Almohada Suamir 90x40', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Almohadas', 'taxonomy': 'merchant'}])
+('374638942', 'S�banas Fiesta 144 hilos 2� plazas � Percaltrisoft', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Sabanas', 'taxonomy': 'merchant'}])
+('374639031', 'S�banas Fiesta 144 hilos �Modelo Fiesta� 2� plazas � Percaltrisoft', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Sabanas', 'taxonomy': 'merchant'}])
+('374639039', 'S�banas Fiesta Dobby 200 hilos / 2� plazas', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Sabanas', 'taxonomy': 'merchant'}])
+('374639046', 'S�banas Nautica 200 Hilos Queen', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Sabanas', 'taxonomy': 'merchant'}])
+('374639730', 'Respaldo Saluma 160 Queen Size Capitone Ecocuero', None, '', [{'value': 'ALMOHADAS Y ACCESORIOS', 'taxonomy': 'merchant'}, {'value': 'Respaldos', 'taxonomy': 'merchant'}])

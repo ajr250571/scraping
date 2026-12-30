@@ -1,0 +1,51 @@
+﻿{
+ "@type": "Offer",
+ "url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/",
+ "priceCurrency": "ARS",
+ "price": "385563",
+ "shippingDetails": {
+  "@type": "OfferShippingDetails",
+  "shippingRate": {
+   "@type": "MonetaryAmount",
+   "value": 0,
+   "currency": "ARS"
+  },
+  "shippingDestination": {
+   "@type": "DefinedRegion",
+   "addressCountry": "AR",
+   "addressRegion": "T"
+  },
+  "deliveryTime": {
+   "@type": "ShippingDeliveryTime",
+   "handlingTime": {
+    "@type": "QuantitativeValue",
+    "minValue": 0,
+    "maxValue": 1,
+    "unitCode": "DAY"
+   },
+   "transitTime": {
+    "@type": "QuantitativeValue",
+    "minValue": 0,
+    "maxValue": 1,
+    "unitCode": "DAY"
+   }
+  }
+ },
+ "hasMerchantReturnPolicy": {
+  "@type": "MerchantReturnPolicy",
+  "applicableCountry": "AR",
+  "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+  "merchantReturnDays": 5,
+  "merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+ },
+ "availability": "http://schema.org/OutOfStock",
+ "inventoryLevel": {
+  "@type": "QuantitativeValue",
+  "value": "0"
+ },
+ "seller": {
+  "@type": "Organization",
+  "name": "Hipercolchonerias Yubrin"
+ }
+}
+weight: {'@type': 'QuantitativeValue', 'unitCode': 'KGM', 'value': '11'}

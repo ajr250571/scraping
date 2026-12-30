@@ -1,0 +1,97 @@
+﻿category files: 73
+almohadas-y-accesorios                                  | H1='ALMOHADAS Y ACCESORIOS'            | BC=Inicio > ALMOHADAS Y ACCESORIOS | listed=12
+almohadas-y-accesorios/acolchados                       | H1='Acolchados'                        | BC=Inicio > ALMOHADAS Y ACCESORIOS > Acolchados | listed=12
+almohadas-y-accesorios/almohadas                        | H1='Almohadas'                         | BC=Inicio > ALMOHADAS Y ACCESORIOS > Almohadas | listed=12
+almohadas-y-accesorios/protectores                      | H1='Protectores'                       | BC=Inicio > ALMOHADAS Y ACCESORIOS > Protectores | listed=8
+almohadas-y-accesorios/respaldos                        | H1='Respaldos'                         | BC=Inicio > ALMOHADAS Y ACCESORIOS > Respaldos | listed=12
+almohadas-y-accesorios/sabanas                          | H1='Sabanas'                           | BC=Inicio > ALMOHADAS Y ACCESORIOS > Sabanas | listed=12
+black-friday                                            | H1='Black Friday'                      | BC=Inicio > Black Friday | listed=12
+cannon-i5y0r                                            | H1='Cannon'                            | BC=Inicio > Cannon | listed=12
+cannon-i5y0r/cyber-cannon-1go5m                         | H1='Cyber Cannon'                      | BC=Inicio > Cannon > Cyber Cannon | listed=12
+cannon-i5y0r/demas-1pf5b                                | H1='Demas'                             | BC=Inicio > Cannon > Demas | listed=4
+cannon-i5y0r/doral-1wfho                                | H1='Doral'                             | BC=Inicio > Cannon > Doral | listed=9
+cannon-i5y0r/exclusive-ll37r                            | H1='Exclusive'                         | BC=Inicio > Cannon > Exclusive | listed=12
+cannon-i5y0r/principales-mzwja                          | H1='Principales'                       | BC=Inicio > Cannon > Principales | listed=2
+cannon                                                  | H1='Colchones y sommiers Cannon en Tucum�n' | BC=Inicio > Colchones y sommiers Cannon en Tucum�n | listed=21
+colchones-nuevos-1j16k                                  | H1='Colchones nuevos'                  | BC=Inicio > Colchones nuevos | listed=2
+colchones-premium                                       | H1='Colchones Premium'                 | BC=Inicio > Colchones Premium | listed=8
+colchones-premium1                                      | H1='Colchones premium de resortes y espuma' | BC=Inicio > Colchones premium de resortes y espuma | listed=11
+colchones                                               | H1='COLCHONES'                         | BC=Inicio > COLCHONES | listed=12
+colchones/1-1-2-plaza                                   | H1='1 1/2 Plaza'                       | BC=Inicio > COLCHONES > 1 1/2 Plaza | listed=12
+colchones/1-1-2-plaza/100x190                           | H1='100x190'                           | BC=Inicio > COLCHONES > 1 1/2 Plaza > 100x190 | listed=12
+colchones/1-1-2-plaza/90x190                            | H1='90x190'                            | BC=Inicio > COLCHONES > 1 1/2 Plaza > 90x190 | listed=12
+colchones/1-plaza                                       | H1='1 Plaza'                           | BC=Inicio > COLCHONES > 1 Plaza | listed=12
+colchones/1-plaza/80x190                                | H1='80x190'                            | BC=Inicio > COLCHONES > 1 Plaza > 80x190 | listed=12
+colchones/2-plazas                                      | H1='2 Plazas'                          | BC=Inicio > COLCHONES > 2 Plazas | listed=12
+colchones/2-plazas/130x190                              | H1='130x190'                           | BC=Inicio > COLCHONES > 2 Plazas > 130x190 | listed=6
+colchones/2-plazas/140x190                              | H1='140x190'                           | BC=Inicio > COLCHONES > 2 Plazas > 140x190 | listed=12
+colchones/2-plazas/150x190                              | H1='150x190'                           | BC=Inicio > COLCHONES > 2 Plazas > 150x190 | listed=3
+colchones/king-size                                     | H1='King Size'                         | BC=Inicio > COLCHONES > King Size | listed=12
+colchones/king-size/180x200                             | H1='180x200'                           | BC=Inicio > COLCHONES > King Size > 180x200 | listed=12
+colchones/king-size/200x200                             | H1='200x200'                           | BC=Inicio > COLCHONES > King Size > 200x200 | listed=12
+colchones/queen-size                                    | H1='Queen Size'                        | BC=Inicio > COLCHONES > Queen Size | listed=12
+colchones/queen-size/160x190                            | H1='160x190'                           | BC=Inicio > COLCHONES > Queen Size > 160x190 | listed=1
+colchones/queen-size/160x200                            | H1='160x200'                           | BC=Inicio > COLCHONES > Queen Size > 160x200 | listed=12
+cyber-monday-rzzyb                                      | H1='Cyber Monday'                      | BC=Inicio > Cyber Monday | listed=12
+cyber-monday-rzzyb/conj-80-1cbuf                        | H1='Conj 140'                          | BC=Inicio > Cyber Monday > Conj 140 | listed=3
+cyber-monday-rzzyb/conj-80-yam28                        | H1='Conj 80'                           | BC=Inicio > Cyber Monday > Conj 80 | listed=4
+cyber-monday-rzzyb/para-cupon-noche-1ip5h               | H1='Para cupon noche'                  | BC=Inicio > Cyber Monday > Para cupon noche | listed=12
+cyber-monday-rzzyb/secundarios-593lb                    | H1='Secundarios'                       | BC=Inicio > Cyber Monday > Secundarios  | listed=12
+jyv-10wsm                                               | H1='JYV'                               | BC=Inicio > JYV | listed=5
+jyv-10wsm/principales-aukal                             | H1='Principales'                       | BC=Inicio > JYV > Principales | listed=3
+jyv-10wsm/sec-l99ws                                     | H1='Sec'                               | BC=Inicio > JYV > Sec | listed=2
+jyv                                                     | H1=None                                | BC=Inicio > Marca JyV | listed=7
+los-mas-vendidos-2026-1nzc9                             | H1='Los mas Vendidos 2026'             | BC=Inicio > Los mas Vendidos 2026 | listed=6
+los-mas-vendidos-lb762                                  | H1='Los mas vendidos'                  | BC=Inicio > Los mas vendidos  | listed=3
+movimiento-kkxx3                                        | H1='Movimiento'                        | BC=Inicio > Movimiento  | listed=12
+piero-izzlo                                             | H1='Piero'                             | BC=Inicio > Piero | listed=12
+piero-izzlo/para-cupon-1ue63                            | H1='Para cupon'                        | BC=Inicio > Piero > Para cupon | listed=12
+piero-y-cannon-vfnxy                                    | H1='Piero y Cannon'                    | BC=Inicio > Piero y Cannon | listed=2
+piero                                                   | H1=None                                | BC=Inicio > Marca Piero | listed=5
+segunda-quincena                                        | H1='Segunda quincena'                  | BC=Inicio > Segunda quincena | listed=12
+silver-xfsce                                            | H1='Silver'                            | BC=Inicio > Silver | listed=4
+sommiers-premium                                        | H1='Sommiers Premium'                  | BC=Inicio > Sommiers Premium | listed=3
+sommiers                                                | H1='SOMMIERS'                          | BC=Inicio > SOMMIERS | listed=12
+sommiers/1-1-2-plaza1                                   | H1='1 1/2 Plaza'                       | BC=Inicio > SOMMIERS > 1 1/2 Plaza | listed=12
+sommiers/1-1-2-plaza1/100x1901                          | H1='100x190'                           | BC=Inicio > SOMMIERS > 1 1/2 Plaza > 100x190 | listed=11
+sommiers/1-1-2-plaza1/90x1901                           | H1='90x190'                            | BC=Inicio > SOMMIERS > 1 1/2 Plaza > 90x190 | listed=8
+sommiers/1-plaza1                                       | H1='1 Plaza'                           | BC=Inicio > SOMMIERS > 1 Plaza | listed=12
+sommiers/1-plaza1/80x1901                               | H1='80X190'                            | BC=Inicio > SOMMIERS > 1 Plaza > 80X190 | listed=12
+sommiers/2-plazas1                                      | H1='2 Plazas'                          | BC=Inicio > SOMMIERS > 2 Plazas | listed=12
+sommiers/2-plazas1/130x1901                             | H1='130x190'                           | BC=Inicio > SOMMIERS > 2 Plazas > 130x190 | listed=0
+sommiers/2-plazas1/140x1901                             | H1='140x190'                           | BC=Inicio > SOMMIERS > 2 Plazas > 140x190 | listed=12
+sommiers/2-plazas1/150x1901                             | H1='150x190'                           | BC=Inicio > SOMMIERS > 2 Plazas > 150x190 | listed=1
+sommiers/base-de-sommier                                | H1='Base De Sommier'                   | BC=Inicio > SOMMIERS > Base De Sommier | listed=12
+sommiers/king-size1                                     | H1='King Size'                         | BC=Inicio > SOMMIERS > King Size | listed=12
+sommiers/king-size1/180x2001                            | H1='180x200'                           | BC=Inicio > SOMMIERS > King Size > 180x200 | listed=9
+sommiers/king-size1/200x2001                            | H1='200x200'                           | BC=Inicio > SOMMIERS > King Size > 200x200 | listed=5
+sommiers/queen-size1                                    | H1='Queen Size'                        | BC=Inicio > SOMMIERS > Queen Size | listed=3
+sommiers/queen-size1/160x1901                           | H1='160x190'                           | BC=Inicio > SOMMIERS > Queen Size > 160x190 | listed=0
+sommiers/queen-size1/160x2001                           | H1='160x200'                           | BC=Inicio > SOMMIERS > Queen Size > 160x200 | listed=3
+yubrinazo                                               | H1='Yubrinazo'                         | BC=Inicio > Yubrinazo | listed=12
+yubrinazo/100x1902                                      | H1='100x190'                           | BC=Inicio > Yubrinazo > 100x190 | listed=12
+yubrinazo/140x1902                                      | H1='140x190'                           | BC=Inicio > Yubrinazo > 140x190 | listed=12
+yubrinazo/jensen-wjl38                                  | H1='Jensen'                            | BC=Inicio > Yubrinazo > Jensen | listed=2
+
+--- category names in pages but not in MCP categories ---
+['Colchones premium de resortes y espuma', 'Colchones y sommiers Cannon en Tucum�n', 'Los mas vendidos ', 'Marca JyV', 'Marca Piero', 'Movimiento ', 'Secundarios ']
+
+--- MCP categories without a category page match ---
+['Los mas vendidos', 'Movimiento', 'Secundarios']
+
+--- names with multiple URLs ---
+Principales [('https://hipercolchonerias.com.ar/cannon-i5y0r/principales-mzwja/', 'https://hipercolchonerias.com.ar/cannon-i5y0r/principales-mzwja/'), ('https://hipercolchonerias.com.ar/jyv-10wsm/principales-aukal/', 'https://hipercolchonerias.com.ar/jyv-10wsm/principales-aukal/')]
+1 1/2 Plaza [('https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/', 'https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/'), ('https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/', 'https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/')]
+100x190 [('https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/100x190/', 'https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/100x190/'), ('https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/100x1901/', 'https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/100x1901/'), ('https://hipercolchonerias.com.ar/yubrinazo/100x1902/', 'https://hipercolchonerias.com.ar/yubrinazo/100x1902/')]
+90x190 [('https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/90x190/', 'https://hipercolchonerias.com.ar/colchones/1-1-2-plaza/90x190/'), ('https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/90x1901/', 'https://hipercolchonerias.com.ar/sommiers/1-1-2-plaza1/90x1901/')]
+1 Plaza [('https://hipercolchonerias.com.ar/colchones/1-plaza/', 'https://hipercolchonerias.com.ar/colchones/1-plaza/'), ('https://hipercolchonerias.com.ar/sommiers/1-plaza1/', 'https://hipercolchonerias.com.ar/sommiers/1-plaza1/')]
+2 Plazas [('https://hipercolchonerias.com.ar/colchones/2-plazas/', 'https://hipercolchonerias.com.ar/colchones/2-plazas/'), ('https://hipercolchonerias.com.ar/sommiers/2-plazas1/', 'https://hipercolchonerias.com.ar/sommiers/2-plazas1/')]
+130x190 [('https://hipercolchonerias.com.ar/colchones/2-plazas/130x190/', 'https://hipercolchonerias.com.ar/colchones/2-plazas/130x190/'), ('https://hipercolchonerias.com.ar/sommiers/2-plazas1/130x1901/', 'https://hipercolchonerias.com.ar/sommiers/2-plazas1/130x1901/')]
+140x190 [('https://hipercolchonerias.com.ar/colchones/2-plazas/140x190/', 'https://hipercolchonerias.com.ar/colchones/2-plazas/140x190/'), ('https://hipercolchonerias.com.ar/sommiers/2-plazas1/140x1901/', 'https://hipercolchonerias.com.ar/sommiers/2-plazas1/140x1901/'), ('https://hipercolchonerias.com.ar/yubrinazo/140x1902/', 'https://hipercolchonerias.com.ar/yubrinazo/140x1902/')]
+150x190 [('https://hipercolchonerias.com.ar/colchones/2-plazas/150x190/', 'https://hipercolchonerias.com.ar/colchones/2-plazas/150x190/'), ('https://hipercolchonerias.com.ar/sommiers/2-plazas1/150x1901/', 'https://hipercolchonerias.com.ar/sommiers/2-plazas1/150x1901/')]
+King Size [('https://hipercolchonerias.com.ar/colchones/king-size/', 'https://hipercolchonerias.com.ar/colchones/king-size/'), ('https://hipercolchonerias.com.ar/sommiers/king-size1/', 'https://hipercolchonerias.com.ar/sommiers/king-size1/')]
+180x200 [('https://hipercolchonerias.com.ar/colchones/king-size/180x200/', 'https://hipercolchonerias.com.ar/colchones/king-size/180x200/'), ('https://hipercolchonerias.com.ar/sommiers/king-size1/180x2001/', 'https://hipercolchonerias.com.ar/sommiers/king-size1/180x2001/')]
+200x200 [('https://hipercolchonerias.com.ar/colchones/king-size/200x200/', 'https://hipercolchonerias.com.ar/colchones/king-size/200x200/'), ('https://hipercolchonerias.com.ar/sommiers/king-size1/200x2001/', 'https://hipercolchonerias.com.ar/sommiers/king-size1/200x2001/')]
+Queen Size [('https://hipercolchonerias.com.ar/colchones/queen-size/', 'https://hipercolchonerias.com.ar/colchones/queen-size/'), ('https://hipercolchonerias.com.ar/sommiers/queen-size1/', 'https://hipercolchonerias.com.ar/sommiers/queen-size1/')]
+160x190 [('https://hipercolchonerias.com.ar/colchones/queen-size/160x190/', 'https://hipercolchonerias.com.ar/colchones/queen-size/160x190/'), ('https://hipercolchonerias.com.ar/sommiers/queen-size1/160x1901/', 'https://hipercolchonerias.com.ar/sommiers/queen-size1/160x1901/')]
+160x200 [('https://hipercolchonerias.com.ar/colchones/queen-size/160x200/', 'https://hipercolchonerias.com.ar/colchones/queen-size/160x200/'), ('https://hipercolchonerias.com.ar/sommiers/queen-size1/160x2001/', 'https://hipercolchonerias.com.ar/sommiers/queen-size1/160x2001/')]

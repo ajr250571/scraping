@@ -1,0 +1,7 @@
+﻿shipping rate: {'0': 658}
+countries: {'AR': 658}
+return days: {'5': 658}
+handling: {"{'@type': 'QuantitativeValue', 'minValue': 0, 'maxValue': 1, 'unitCode': 'DAY'}": 658}
+transit: {"{'@type': 'QuantitativeValue', 'minValue': 0, 'maxValue': 1, 'unitCode': 'DAY'}": 658}
+seller: {'Hipercolchonerias Yubrin': 658}
+inventory == stock: {'True': 658}

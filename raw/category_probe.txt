@@ -1,0 +1,42 @@
+﻿==== https://hipercolchonerias.com.ar/colchones/ 200 659809
+LD type: Organization name: Hipercolchonerias Yubrin
+LD type: WebPage name: Colchones en Tucum�n | Env�o gratis | Hipercolchoner�as Yubrin
+{"@context": "https://schema.org/", "@type": "WebPage", "name": "Colchones en Tucum�n | Env�o gratis | Hipercolchoner�as Yubrin", "description": "Colchones en Tucum�n: 1 plaza, 2 plazas, Queen y King. Env�o gratis, cuotas y ofertas en Hipercolchoner�as Yubrin. Compr� online y recib� en tu casa.", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://hipercolchonerias.com.ar"}, {"@type": "ListItem", "position": 2, "name": "COLCHONES", "item": "https://hipercolchonerias.com.ar/colchones/"}]}}
+LD type: Product name: Colch�n 2 Plazas Cannon Exclusive Euro Pillow 140x190
+LD type: Product name: Colch�n 2 Plazas Gani Silver Flex Espuma 140x190
+LD type: Product name: Colch�n 1 Plaza Suavestar Lujo Espuma 80x190
+LD type: Product name: Colch�n 2 Plazas Gani Gold Spring Resortes 140x190
+LD type: Product name: Colch�n 1 Plaza y Media Piero Fleur Euro Pillow Espuma 90x190
+LD type: Product name: Colch�n 2 Plazas Natural Soft Select Espuma 140x190
+LD type: Product name: Colch�n 2 Plazas Piero Fleur Euro Pillow Espuma 140x190
+LD type: Product name: Colch�n 1 Plaza Cannon Platino Resortes 80x190
+LD type: Product name: Colch�n 2 Plazas Cannon Lyon Espuma 140x190
+LD type: Product name: Colch�n 1 Plaza y Media Cannon Lyon Espuma 100x190
+LD type: Product name: Colch�n 2 Plazas JYV Ares Espuma 140x190
+LD type: Product name: Colch�n 2 Plazas Suavegom Preston Resortes 140x190
+H1: COLCHONES
+product links: 48
+pagination 43
+page= 0
+total_count 0
+==== https://hipercolchonerias.com.ar/yubrinazo/ 200 604606
+LD type: Organization name: Hipercolchonerias Yubrin
+LD type: WebPage name: Comprar Yubrinazo en Hipercolchonerias Yubrin
+{"@context": "https://schema.org/", "@type": "WebPage", "name": "Comprar Yubrinazo en Hipercolchonerias Yubrin", "description": "Compr� online productos de Yubrinazo desde $267.802,00. Tenemos colch�n 2 plazas cannon exclusive euro pillow 140x190, colch�n 2 plazas gani silver flex espuma 140x190 y m�s. Hac� tu pedido y pagalo onl...", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://hipercolchonerias.com.ar"}, {"@type": "ListItem", "position": 2, "name": "Yubrinazo", "item": "https://hipercolchonerias.com.ar/yubrinazo/"}]}}
+LD type: Product name: Colch�n 2 Plazas Cannon Exclusive Euro Pillow 140x190
+LD type: Product name: Colch�n 2 Plazas Gani Silver Flex Espuma 140x190
+LD type: Product name: Colch�n y Sommier 2 Plazas Piero Bahia Euro Pillow Resortes 140x190
+LD type: Product name: Colch�n 2 Plazas Cannon Lyon Espuma 140x190
+LD type: Product name: Colch�n 1 Plaza y Media Cannon Lyon Espuma 100x190
+LD type: Product name: Colch�n y Sommier 2 Plazas JYV Ares Espuma 140x190
+LD type: Product name: Colch�n 2 Plazas JYV Ares Espuma 140x190
+LD type: Product name: Colch�n y Sommier 2 Plazas Cannon Exclusive Euro Pillow 140x190
+LD type: Product name: Colch�n y Sommier 2 Plazas Cannon Exclusive Euro Pillow 150x190
+LD type: Product name: Colch�n y Sommier 1 Plaza y Media Cannon Exclusive Euro Pillow 90x190
+LD type: Product name: Colch�n y Sommier 1 Plaza y Media JYV Jensen Euro Pillow Espuma 90x190
+LD type: Product name: Colch�n 1 Plaza y Media Gani Silver Flex Espuma 100x190
+H1: Yubrinazo
+product links: 48
+pagination 28
+page= 0
+total_count 0

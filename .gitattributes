@@ -1,0 +1,22 @@
+# Normalizar finales de línea en el repo
+* text=auto eol=lf
+
+# Scripts de Windows
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Datos y binarios: sin diffs de texto ni conversión de EOL
+*.json -text
+*.xml -text
+*.html -text
+*.db binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary
+
+# No contar líneas en datos generados
+raw/** linguist-vendored
+reports/validation.md linguist-generated

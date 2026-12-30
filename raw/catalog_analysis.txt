@@ -1,0 +1,70 @@
+﻿products: 658
+variants per product distribution: {1: 658}
+total variants: 658
+with options: 0
+with media: 650
+product keys: {'id': 658, 'handle': 658, 'url': 658, 'title': 658, 'description': 658, 'categories': 658, 'price_range': 658, 'list_price_range': 541, 'media': 650, 'variants': 658, 'tags': 62}
+variant keys: {'id': 658, 'title': 658, 'sku': 658, 'description': 658, 'price': 658, 'list_price': 541, 'availability': 658}
+categories: 52
+   ('COLCHONES', 'merchant') 285
+   ('SOMMIERS', 'merchant') 222
+   ('Yubrinazo', 'merchant') 185
+   ('2 Plazas', 'merchant') 151
+   ('ALMOHADAS Y ACCESORIOS', 'merchant') 151
+   ('Piero', 'merchant') 124
+   ('Para cupon', 'merchant') 119
+   ('140x190', 'merchant') 114
+   ('1 1/2 Plaza', 'merchant') 108
+   ('Cyber Monday', 'merchant') 99
+   ('Para cupon noche', 'merchant') 88
+   ('King Size', 'merchant') 85
+   ('Cannon', 'merchant') 77
+   ('Movimiento', 'merchant') 75
+   ('100x190', 'merchant') 70
+   ('1 Plaza', 'merchant') 67
+   ('Segunda quincena', 'merchant') 67
+   ('Cyber Cannon', 'merchant') 66
+   ('Queen Size', 'merchant') 55
+   ('160x200', 'merchant') 52
+   ('Respaldos', 'merchant') 52
+   ('200x200', 'merchant') 46
+   ('Black Friday', 'merchant') 45
+   ('80x190', 'merchant') 41
+   ('180x200', 'merchant') 39
+   ('90x190', 'merchant') 38
+   ('Base De Sommier', 'merchant') 37
+   ('Almohadas', 'merchant') 34
+   ('Sabanas', 'merchant') 30
+   ('130x190', 'merchant') 26
+   ('80X190', 'merchant') 26
+   ('Acolchados', 'merchant') 25
+   ('Exclusive', 'merchant') 20
+   ('Secundarios', 'merchant') 14
+   ('Principales', 'merchant') 11
+   ('150x190', 'merchant') 11
+   ('Los mas Vendidos 2026', 'merchant') 10
+   ('JYV', 'merchant') 10
+   ('Colchones Premium', 'merchant') 10
+   ('Doral', 'merchant') 9
+   ('Protectores', 'merchant') 9
+   ('Demas', 'merchant') 8
+   ('Piero y Cannon', 'merchant') 7
+   ('Conj 140', 'merchant') 6
+   ('Sec', 'merchant') 6
+   ('Silver', 'merchant') 6
+   ('Conj 80', 'merchant') 5
+   ('Los mas vendidos', 'merchant') 5
+   ('Sommiers Premium', 'merchant') 5
+   ('Colchones nuevos', 'merchant') 4
+   ('Jensen', 'merchant') 3
+   ('160x190', 'merchant') 3
+distinct tags: 22 top: [('espuma', 61), ('soporte', 48), ('JyV', 46), ('firmeza', 41), ('confort', 36), ('colchon', 35), ('virtus', 8), ('sommier', 8), ('alta', 7), ('conjunto', 7), ('natural', 3), ('Natural Soft', 3), ('hefesto', 2), ('jyv', 2), ('king size', 2)]
+products with any available variant: {False: 282, True: 376}
+media types: {'image': 1291}
+example options: None
+example variants: None
+missing description.plain: 0
+missing description.html: 20
+sitemap product urls: 658
+in sitemap not in MCP: 0 []
+in MCP not in sitemap: 0 []

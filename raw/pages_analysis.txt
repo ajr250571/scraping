@@ -1,0 +1,41 @@
+﻿page files: 658 catalog: 658
+warnings: {}
+missing: {'brand': 28}
+langs: {'es-AR': 658}
+n sizes of ls_variants: {1: 658}
+price mismatches: 0 []
+availability mismatches: 0 []
+variant count mismatches: 0 []
+sku mismatches: 0 []
+stock/avail combos: {(False, False): 282, (True, True): 376}
+title mismatch: 0 []
+breadcrumb names distinct: 25
+  BC COLCHONES 285
+  BC SOMMIERS 222
+  BC 2 Plazas 151
+  BC ALMOHADAS Y ACCESORIOS 151
+  BC 140x190 114
+  BC 1 1/2 Plaza 108
+  BC King Size 85
+  BC 100x190 70
+  BC 1 Plaza 67
+  BC Queen Size 55
+  BC 160x200 52
+  BC Respaldos 52
+  BC 200x200 46
+  BC 80x190 41
+  BC 180x200 39
+  BC 90x190 38
+  BC Base De Sommier 37
+  BC Almohadas 34
+  BC Sabanas 30
+  BC 130x190 26
+  BC 80X190 26
+  BC Acolchados 25
+  BC 150x190 11
+  BC Protectores 9
+  BC 160x190 3
+catalog categories vs breadcrumb names diff:
+mcp cats not in breadcrumbs: ['Black Friday', 'Cannon', 'Colchones Premium', 'Colchones nuevos', 'Conj 140', 'Conj 80', 'Cyber Cannon', 'Cyber Monday', 'Demas', 'Doral', 'Exclusive', 'JYV', 'Jensen', 'Los mas Vendidos 2026', 'Los mas vendidos', 'Movimiento', 'Para cupon', 'Para cupon noche', 'Piero', 'Piero y Cannon', 'Principales', 'Sec', 'Secundarios', 'Segunda quincena', 'Silver', 'Sommiers Premium', 'Yubrinazo']
+breadcrumb cats not in mcp: []
+total stock units: 3125 products with availability: 376

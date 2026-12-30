@@ -1,0 +1,1585 @@
+﻿len 854535
+--- LD+JSON ---
+
+{
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	"name": "Hipercolchonerias Yubrin",
+		"logo": "https://acdn-us.mitiendanube.com/stores/008/035/510/themes/common/logo-18968354665891948-1790963473-c4f2eed6ad70a1885761217cbdaa4bea1790963473.png?0",
+		"url": "https://hipercolchonerias.com.ar"
+			,"sameAs": [
+					"https://instagram.com/hiperyubrinsa"
+			]
+	}
+
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "WebPage",
+		"name": "Colch�n 1 Plaza JYV Ares 80x190 Espuma",
+					"description": "Colch�n 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m�, firme, 28 cm, hasta 110 kg por persona. Colch�n solo, sin base.",
+				"breadcrumb": {
+			"@type": "BreadcrumbList",
+			"itemListElement": [
+			{
+				"@type": "ListItem",
+				"position": 1,
+				"name": "Inicio",
+				"item": "https://hipercolchonerias.com.ar"
+			},												{
+						"@type": "ListItem",
+						"position": 2,
+						"name": "COLCHONES",
+						"item": "https://hipercolchonerias.com.ar/colchones/"
+					},									{
+						"@type": "ListItem",
+						"position": 3,
+						"name": "1 Plaza",
+						"item": "https://hipercolchonerias.com.ar/colchones/1-plaza/"
+					},									{
+						"@type": "ListItem",
+						"position": 4,
+						"name": "80x190",
+						"item": "https://hipercolchonerias.com.ar/colchones/1-plaza/80x190/"
+					},									{
+						"@type": "ListItem",
+						"position": 5,
+						"name": "Colch�n 1 Plaza JYV Ares Espuma 80x190",
+						"item": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/"
+					}										]
+		},
+		"mainEntity": {
+			"@type": "Product",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/",
+			"name": "Colch�n 1 Plaza JYV Ares Espuma 80x190",
+			"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5c5f17864634008023-480-0.webp",
+			"description": "Colch�n 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m�, firme, 28 cm, hasta 110 kg por persona. Colch�n solo, sin base.",
+						"sku": "1245",
+										"brand": {
+					"@type": "Brand",
+					"name": "JyV"
+				},
+										"weight": {
+					"@type": "QuantitativeValue",
+					"unitCode": "KGM",
+					"value": "11"
+				},
+						"offers": {
+				"@type": "Offer",
+				"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/",
+				"priceCurrency": "ARS",
+				"price": "385563",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+									"availability": "http://schema.org
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavestar-super-star-resortes-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Suavestar Super Star Resortes 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/1-2-bb5a1d9bdea3d1c9a017898237071929-480-0.webp",
+		"description": "Colch�n 1 plaza Suavestar Super Star 80x190: resortes Maxspring + espuma de alta densidad, firme, 28 cm, hasta 90 kg. Colch�n solo, sin base.",
+				"sku": "3220",
+							"brand": {
+				"@type": "Brand",
+				"name": "Suavestar"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "33"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavestar-super-star-resortes-80x190/",
+			"priceCurrency": "ARS",
+			"price": "499144",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "4"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-natural-soft-relax-espuma-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Natural Soft Relax Espuma 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/4-9-8cec865d08c223e56b17898222880763-480-0.webp",
+		"description": "Colch�n 1 plaza Natural Soft Relax 80x190: espuma de media densidad 21 kg/m�, firmeza moderada, 20 cm, hasta 70 kg por persona. Sin base.",
+				"sku": "1237",
+							"brand": {
+				"@type": "Brand",
+				"name": "Natural Soft"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "7.3"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-natural-soft-relax-espuma-80x190/",
+			"priceCurrency": "ARS",
+			"price": "241021",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "26"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavestar-lujo-espuma-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Suavestar Lujo Espuma 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/sua-lujo-1-7787de82339f43111517898236719281-480-0.webp",
+		"description": "Colch�n 1 plaza Suavestar Lujo 80x190: espuma de alta densidad 25 kg/m�, firme, 23 cm, hasta 90 kg. Colch�n solo, sin base.",
+				"sku": "3311",
+							"brand": {
+				"@type": "Brand",
+				"name": "Suavestar"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "20"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavestar-lujo-espuma-80x190/",
+			"priceCurrency": "ARS",
+			"price": "343690",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "17"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-fun-espuma-80x190-ah1gi/"
+		},
+		"name": "Colch�n 1 Plaza JYV Fun Espuma 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/1-4cac91c6739184548b17961367009419-480-0.webp",
+		"description": "Colch�n 1 plaza JYV Fun 80x190: espuma de alta densidad 28 kg/m�, firme, 26 cm, hasta 100 kg por persona. Colch�n solo, sin base.",
+				"sku": "1352",
+							"brand": {
+				"@type": "Brand",
+				"name": "JYV"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "11.066"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-fun-espuma-80x190-ah1gi/",
+			"priceCurrency": "ARS",
+			"price": "320892",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "45"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-piero-fleur-euro-pillow-espuma-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Piero Fleur Euro Pillow Espuma 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/fleur-1ab-cfa044444c1d4fe97617898227560231-480-0.webp",
+		"description": "Colch�n 1 plaza Piero Fleur Euro Pillow 80x190: espuma 26 kg/m� con Euro Pillow, firme, 26 cm, hasta 90 kg. Colch�n solo, sin base.",
+				"sku": "9430",
+							"brand": {
+				"@type": "Brand",
+				"name": "Piero"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "9"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-piero-fleur-euro-pillow-espuma-80x190/",
+			"priceCurrency": "ARS",
+			"price": "395315",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "20"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-cannon-doral-resortes-continuos-80x190-18uj6/"
+		},
+		"name": "Colch�n 1 Plaza Cannon Doral Resortes Continuos 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/01-colchon-doral-190x100x27-1-24a72f1119b38d59f217898223909334-1024-1024-2bd53dab920468405217978641935794-480-0.webp",
+		"description": "Colch�n 1 plaza Cannon Doral 80x190: resortes continuos de acero templado, blando, 27 cm, hasta 110 kg. Colch�n solo, sin base.",
+				"sku": "3693",
+							"brand": {
+				"@type": "Brand",
+				"name": "Cannon"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "23"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-cannon-doral-resortes-continuos-80x190-18uj6/",
+			"priceCurrency": "ARS",
+			"price": "613029",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "6"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-gani-red-spring-ep-resortes-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Gani Red Spring EP Resortes 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/colchon-red-spring-chico-3dc2d77ca838b4495617898233897036-480-0.webp",
+		"description": "Colch�n 1 plaza Gani Red Spring EP 80x190: resortes continuos Ultra Coil, firme, 28 cm, hasta 90 kg. Colch�n solo, sin base.",
+				"sku": "9052",
+							"brand": {
+				"@type": "Brand",
+				"name": "Gani"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "19"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-gani-red-spring-ep-resortes-80x190/",
+			"priceCurrency": "ARS",
+			"price": "607205",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "4"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavegom-merit-espuma-80x190/"
+		},
+		"name": "Colch�n 1 Plaza Suavegom Merit Espuma 80x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/merit-a80-2e85d05c7cd9afe50c17898234509427-480-0.webp",
+		"description": "Colch�n 1 plaza Suavegom Merit 80x190: espuma 30 kg/m�, firme, 23 cm, hasta 110 kg. Colch�n solo, sin base.",
+				"sku": "3748",
+							"brand": {
+				"@type": "Brand",
+				"name": "Suavegom"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "10.5"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/colchon-1-plaza-suavegom-merit-espuma-80x190/",
+			"priceCurrency": "ARS",
+			"price": "387301",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "11"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/almohada-fiberball-nativa-90x50/"
+		},
+		"name": "Almohada FiberBall Nativa 90x50",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/duvetina-3-1631f466686dfe8a2917921674654740-480-0.webp",
+		"description": "Esta almohada se diferencia del resto porque se encuentra rellena con microesferas de fibra poli�ster hueca FiberBall, 100% siliconadas, que ofrecen una suavidad excepcional y un soporte ideal. La funda de percal con estampado blanco sobre blanco incluye una faja y un vivo perimetral",
+				"sku": "8706",
+									"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "1.15"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/almohada-fiberball-nativa-90x50/",
+			"priceCurrency": "ARS",
+			"price": "48986",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "10"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/almohada-cervical-piero-espuma-65x35/"
+		},
+		"name": "Almohada Cervical Piero Espuma 65x35",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/1-17-cc3c6b75f4e47af8e917921673688648-480-0.webp",
+		"description": "Almohada Cervical Piero Espuma 65x35",
+				"sku": "679",
+							"brand": {
+				"@type": "Brand",
+				"name": "Piero"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "0.5"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/almohada-cervical-piero-espuma-65x35/",
+			"priceCurrency": "ARS",
+			"price": "45661",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "25"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/almohada-suamir-80x40/"
+		},
+		"name": "Almohada Suamir 80x40",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/suammir-492ec3ec045ee4f56d17921676213005-480-0.webp",
+		"description": "Esta almohada se carcacteriza, porque en el centro de sus fibras de alta calidad, posee un n�cleo de�Espuma Hipersoft, alta densidad de 26 kg/m3.",
+				"sku": "4339",
+									"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "0.85"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/almohada-suamir-80x40/",
+			"priceCurrency": "ARS",
+			"price": "62667",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "23"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/almohada-dubella-70x40/"
+		},
+		"name": "Almohada Dubella 70x40",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/almohada-dubella-70x40-2-2fa22e4b5e5b7078fd17921674347267-480-0.webp",
+		"description": "La almohada �Dubella Soft� de 70�40 cm es una excelente opci�n para quienes buscan confort individual con un tama�o amplio. Su rellenado con fibra hueca siliconada tratada mediante cardado y peinado le otorga una estructura mullida y duradera. La funda en tejido percal de 180 hilos brinda un tacto s",
+				"sku": "4761",
+									"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "0.8"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/almohada-dubella-70x40/",
+			"priceCurrency": "ARS",
+			"price": "39190",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "78"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-200cm-modena-lino-gris-oscuro/"
+		},
+		"name": "Respaldo Saluma 200cm Modena Lino Gris Oscuro",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/respaldo-modena-gris-oscuro-160-1-9c343214db13ae6c4917921685010465-480-0.webp",
+		"description": "Respaldo Saluma 200cm Modena Lino Gris Oscuro  Agrega un toque de elegancia y confort a tu dormitorio con este hermoso Respaldo Saluma 200cm Modena Lino Gris Oscuro. Dise�ado para destacar, novedoso y elegante  ",
+				"sku": "6898",
+							"brand": {
+				"@type": "Brand",
+				"name": "Saluma"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "25"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-200cm-modena-lino-gris-oscuro/",
+			"priceCurrency": "ARS",
+			"price": "190016",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "1"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-160cm-queen-gamuzado-capitone1/"
+		},
+		"name": "Respaldo Saluma 160cm Queen Gamuzado Capitone",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/160-pana-capitone-negro-266191e37c0fcd911f17921684493322-480-0.webp",
+		"description": "Agrega un toque de elegancia y confort a tu dormitorio con este hermoso respaldo de sommiers tama�o Queen. Dise�ado para destacar, combina estilo cl�sico con materiales de alta calidad.  ",
+				"sku": "6673",
+							"brand": {
+				"@type": "Brand",
+				"name": "Saluma"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "10"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-160cm-queen-gamuzado-capitone1/",
+			"priceCurrency": "ARS",
+			"price": "212780",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "2"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-160cm-modena-lino-gris-oscuro/"
+		},
+		"name": "Respaldo Saluma 160cm Modena Lino Gris Oscuro",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/respaldo-modena-gris-oscuro-160-6468cb4c5f92998ba817921684292959-480-0.webp",
+		"description": "Respaldo Saluma 160cm Modena Lino Gris Oscuro  Agrega un toque de elegancia y confort a tu dormitorio con este hermoso Respaldo Saluma 160cm Modena Lino Gris Oscuro. Dise�ado para destacar, novedoso y elegante  ",
+				"sku": "6890",
+							"brand": {
+				"@type": "Brand",
+				"name": "Saluma"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "18"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/respaldo-saluma-160cm-modena-lino-gris-oscuro/",
+			"priceCurrency": "ARS",
+			"price": "151236",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "4"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/cubrecolchon-fiberball-ajustable-1-1-2-plaza-90x190/"
+		},
+		"name": "Cubrecolch�n Fiberball Ajustable 1 1/2 Plaza 90x190",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/rockstar-16-1-df6361c84acd7aa0b317921679693840-480-0.webp",
+		"description": "Cubrecolch�n Fiberball Ajustable 1 1/2 Plaza 90x190  El Cubrecolch�n Fiberball Ajustable 1 1/2 Plaza est� dise�ado para brindar protecci�n y confort al sistema de descanso. Su superficie suave y acolchada permite mejorar la sensaci�n al acostarse, mientras protege el colch�n frente al uso diario.  G",
+				"sku": "4586",
+							"brand": {
+				"@type": "Brand",
+				"name": "Fiberball"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "1.5"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/cubrecolchon-fiberball-ajustable-1-1-2-plaza-90x190/",
+			"priceCurrency": "ARS",
+			"price": "50841",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "5"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/sabanas-fiesta-dobby-200-hilos-2-plazas/"
+		},
+		"name": "S�banas Fiesta Dobby 200 hilos / 2� plazas",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/unnamed-file-5-772da3b491b52f749317921678892398-480-0.webp",
+		"description": "El Juego de s�banas Fiesta Dobby 200 hilos Full / 2� plazas combina dise�o cl�sico con funcionalidad. Su tela Dobby imprime una textura distintiva que realza la est�tica del dormitorio. Confeccionado en una mezcla de algod�n y poli�ster de 200 hilos, busca ofrecer suavidad y resistencia al uso diari",
+				"sku": "6472",
+									"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "1.15"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/sabanas-fiesta-dobby-200-hilos-2-plazas/",
+			"priceCurrency": "ARS",
+			"price": "90773",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "2"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/sabanas-fiesta-144-hilos-modelo-fiesta-2-plazas-percaltrisoft/"
+		},
+		"name": "S�banas Fiesta 144 hilos �Modelo Fiesta� 2� plazas � Percaltrisoft",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/unnamed-file-2-7b70f1d5b612412dfe17921678862000-480-0.webp",
+		"description": "El Juego de s�banas Fiesta 144 hilos 2� plazas es ideal si busc�s una opci�n elegante y funcional para colchones de 140�190�30 cm. Su tono liso combina con cualquier estilo decorativo. Confeccionado en percaltrisoft de 144 hilos, con mezcla 48 % algod�n / 52 % poli�ster, ofrece buen equilibrio entre",
+				"sku": "4472",
+									"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "1.1"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/sabanas-fiesta-144-hilos-modelo-fiesta-2-plazas-percaltrisoft/",
+			"priceCurrency": "ARS",
+			"price": "71182",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "3"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/sabanas-danubio-144h-queen-size-verde/"
+		},
+		"name": "S�banas Danubio 144H Queen Size Verde",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/dan-verde-5184-de6c774fa9e3fc5cb117921676851688-480-0.webp",
+		"description": "El juego de S�banas Danubio 144H Queen Size Verde 100% algod�n peinado est� dise�ado para ofrecer suavidad, durabilidad y una experiencia de descanso confortable. Gracias a su confecci�n con algod�n de alta calidad, brinda una textura agradable al tacto y una excelente resistencia al uso diario.  Es",
+				"sku": "8811",
+							"brand": {
+				"@type": "Brand",
+				"name": "Danubio"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "2.8"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/sabanas-danubio-144h-queen-size-verde/",
+			"priceCurrency": "ARS",
+			"price": "88283",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "5"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+--- LD+JSON ---
+
+	{
+		"@context": "https://schema.org/",
+		"@type": "Product",
+		"mainEntityOfPage": {
+			"@type": "WebPage",
+			"@id": "https://hipercolchonerias.com.ar/productos/sabanas-danubio-144h-1-1-2-plaza-blanca/"
+		},
+		"name": "S�banas Danubio 144H 1 1/2 Plaza Blanca",
+		"image": "https://acdn-us.mitiendanube.com/stores/008/035/510/products/dan-blanca-5178-2ed15e6febbdd917ac17921676631018-480-0.webp",
+		"description": "El juego de S�banas Danubio 144H 1 1/2 Plaza Blanca 100% algod�n peinado est� dise�ado para ofrecer suavidad, durabilidad y una experiencia de descanso confortable. Gracias a su confecci�n con algod�n de alta calidad, brinda una textura agradable al tacto y una excelente resistencia al uso diario.  ",
+				"sku": "5178",
+							"brand": {
+				"@type": "Brand",
+				"name": "Danubio"
+			},
+							"weight": {
+				"@type": "QuantitativeValue",
+				"unitCode": "KGM",
+				"value": "2"
+			},
+				"offers": {
+			"@type": "Offer",
+			"url": "https://hipercolchonerias.com.ar/productos/sabanas-danubio-144h-1-1-2-plaza-blanca/",
+			"priceCurrency": "ARS",
+			"price": "64799",
+			"shippingDetails": {
+				"@type": "OfferShippingDetails",
+				"shippingRate": {
+					"@type": "MonetaryAmount",
+					"value": 0,
+					"currency": "ARS"
+				},
+				"shippingDestination": {
+					"@type": "DefinedRegion",
+					"addressCountry": "AR",
+					"addressRegion": "T"
+				},
+				"deliveryTime": {
+					"@type": "ShippingDeliveryTime",
+					"handlingTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					},
+					"transitTime": {
+						"@type": "QuantitativeValue",
+						"minValue": 0,
+						"maxValue": 1,
+						"unitCode": "DAY"
+					}
+				}
+			},
+			"hasMerchantReturnPolicy": {
+				"@type": "MerchantReturnPolicy",
+				"applicableCountry": "AR",
+				"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+				"merchantReturnDays": 5,
+				"merchantReturnLink": "https://hipercolchonerias.com.ar/politicas-de-devolucion/"
+			},
+							"availability": "http://schema.org/InStock",
+				"inventoryLevel": {
+					"@type": "QuantitativeValue",
+					"value": "2"
+				},
+						"seller": {
+				"@type": "Organization",
+				"name": "Hipercolchonerias Yubrin"
+			}
+		}
+	}
+	
+META description = Colch�n 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m�, firme, 28 cm, hasta 110 kg por persona. Colch�n solo, sin base.
+META og:site_name = Hipercolchonerias Yubrin
+META og:url = https://hipercolchonerias.com.ar/productos/colchon-1-plaza-jyv-ares-espuma-80x190/
+META og:title = Colch�n 1 Plaza JYV Ares Espuma 80x190
+META og:description = Colch�n 1 plaza JYV Ares 80x190: espuma de alta densidad 30 kg/m�, firme, 28 cm, hasta 110 kg por persona. Colch�n solo, sin base.
+META og:type = tiendanube:product
+META og:image = http://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5c5f17864634008023-640-0.webp
+META og:image:secure_url = https://acdn-us.mitiendanube.com/stores/008/035/510/products/9-a3b721c8f54a7c5c5f17864634008023-640-0.webp
+META tiendanube:price = 385563
+VAR match LS\.product\s*=\s*(\ -> LS.product = {
+        id : 360292686,
+        name : 'Colch\u00F3n\u00201\u0020Plaza\u0020JYV\u0020Ares\u0020Espuma\u002080x190',
+        requires_shipping: true,
+        brand: 'JyV',
+        tags : [
+                        'JyV',                        'colchon',                        'espuma',
+INLINE SCRIPT len 6962      var LS = LS || {};     LS.store = {         id : 8035510,         url : "tiendademgallardoconsulto.mitiendanube.com",         custom_url : "hipercolchonerias.com.ar",         ga4_measurement_id : "G-56Q0D4322F",         gads_measurement_id : "AW-16593498621",         has_preexisting_google_mc_c
