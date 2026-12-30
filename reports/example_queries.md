@@ -324,7 +324,7 @@ SELECT key, value FROM meta ORDER BY key
 | key | value |
 |---|---|
 | available_products | 376 |
-| built_at_utc | 2026-12-30T16:35:56+00:00 |
+| built_at_utc | 2026-12-30T16:38:23+00:00 |
 | catalog_snapshot_mtime_utc | 2026-12-30T15:54:12+00:00 |
 | catalog_total_count | 658 |
 | categories_count | 52 |
